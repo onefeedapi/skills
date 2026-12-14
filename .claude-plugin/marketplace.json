@@ -1,0 +1,12 @@
+{
+  "name": "onefeedapi",
+  "metadata": { "description": "OneFeedAPI social research skills for Claude Code" },
+  "owner": { "name": "OneFeedAPI" },
+  "plugins": [
+    {
+      "name": "onefeedapi",
+      "source": "./",
+      "description": "Four social research workflows for OneFeedAPI MCP."
+    }
+  ]
+}

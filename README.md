@@ -4,6 +4,22 @@
 
 Try this first: “Find the Xiaohongshu note search operation and explain its parameters. Stop before calling it.” This checks discovery without spending credits.
 
+## Claude Code · 安装四个技能
+
+Run these commands in Claude Code to add the OneFeedAPI community marketplace and install all four workflows. Connect [OneFeedAPI MCP](https://onefeedapi.com/mcp/) separately before using the tools.
+
+在 Claude Code 中依次执行以下命令。插件只安装四个技能，使用前请另行[连接 MCP](https://onefeedapi.com/zh/mcp/)。
+
+```text
+/plugin marketplace add onefeedapi/skills
+/plugin install onefeedapi@onefeedapi
+/reload-plugins
+```
+
+Try `/onefeedapi:competitor-monitor` with the prompt below to preview a comparison without making paid queries.
+
+> 对比比亚迪和特斯拉在抖音的讨论。只用 find 和 describe 列出查询计划和费用上限，停下来等我确认。
+
 ## Install in Cursor · 安装到当前项目
 
 From your project directory, preview the four skills and install the competitor monitor. Review the instructions before enabling it.
