@@ -4,6 +4,23 @@
 
 Try this first: “Find the Xiaohongshu note search operation and explain its parameters. Stop before calling it.” This checks discovery without spending credits.
 
+## Install in Cursor · 安装到当前项目
+
+From your project directory, preview the four skills and install the competitor monitor. Review the instructions before enabling it.
+
+```sh
+npx skills add onefeedapi/skills --list
+npx skills add onefeedapi/skills --skill competitor-monitor -a cursor --copy
+```
+
+也可[下载竞品监测 ZIP](https://github.com/onefeedapi/skills/releases/download/competitor-monitor-v1.0.0/onefeedapi-competitor-monitor.zip)。压缩包只包含 SKILL.md，适合支持手动导入的客户端。安装后先连接 OneFeedAPI MCP，再试用下面的指令。
+
+> 对比两家新能源汽车品牌在抖音和小红书上的公开讨论。只用 find 和 describe 列出查询关键词、请求次数和最高费用，等我确认后再查。
+
+The preview should propose at most four first-page queries for two brands on two platforms. Check the quoted USD limit for each query. Never share your API key in chat.
+
+## Available workflows · 可选任务
+
 Four research workflows for MCP-enabled assistants. Configure https://onefeedapi.com/mcp first. Copy a selected directory into your client's skills directory or use its SKILL.md as a manual workflow. Review permissions and spending caps before use.
 
 - [Build a Douyin creator shortlist](creator-shortlist/SKILL.md)
