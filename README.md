@@ -1,5 +1,9 @@
 # OneFeedAPI Skills
 
+[MCP setup](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=skills) · [中文配置](https://onefeedapi.com/zh/mcp/?utm_source=github&utm_medium=referral&utm_campaign=skills)
+
+Try this first: “Find the Xiaohongshu note search operation and explain its parameters. Stop before calling it.” This checks discovery without spending credits.
+
 Four research workflows for MCP-enabled assistants. Configure https://onefeedapi.com/mcp first. Copy a selected directory into your client's skills directory or use its SKILL.md as a manual workflow. Review permissions and spending caps before use.
 
 - [Build a Douyin creator shortlist](creator-shortlist/SKILL.md)
