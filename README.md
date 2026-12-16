@@ -4,11 +4,11 @@
 
 Try this first: “Find the Xiaohongshu note search operation and explain its parameters. Stop before calling it.” This checks discovery without spending credits.
 
-## Claude Code · 安装四个技能
+## Claude Code · 安装十二个技能
 
-Run these commands in Claude Code to add the OneFeedAPI community marketplace and install all four workflows. Connect [OneFeedAPI MCP](https://onefeedapi.com/mcp/) separately before using the tools.
+Run these commands in Claude Code to add the OneFeedAPI community marketplace and install all twelve workflows. Connect [OneFeedAPI MCP](https://onefeedapi.com/mcp/) separately before using the tools.
 
-在 Claude Code 中依次执行以下命令。插件只安装四个技能，使用前请另行[连接 MCP](https://onefeedapi.com/zh/mcp/)。
+在 Claude Code 中依次执行以下命令。插件只安装十二个技能，使用前请另行[连接 MCP](https://onefeedapi.com/zh/mcp/)。
 
 ```text
 /plugin marketplace add onefeedapi/skills
@@ -22,7 +22,7 @@ Try `/onefeedapi:competitor-monitor` with the prompt below to preview a comparis
 
 ## Install in Cursor · 安装到当前项目
 
-From your project directory, preview the four skills and install the competitor monitor. Review the instructions before enabling it.
+From your project directory, preview the twelve skills and install the competitor monitor. Review the instructions before enabling it.
 
 ```sh
 npx skills add onefeedapi/skills --list
@@ -37,12 +37,21 @@ The preview should propose at most four first-page queries for two brands on two
 
 ## Available workflows · 可选任务
 
-Four research workflows for MCP-enabled assistants. Configure https://onefeedapi.com/mcp first. Copy a selected directory into your client's skills directory or use its SKILL.md as a manual workflow. Review permissions and spending caps before use.
+Twelve research workflows for MCP-enabled assistants. Configure https://onefeedapi.com/mcp first. Copy a selected directory into your client's skills directory or use its SKILL.md as a manual workflow. Review permissions and spending caps before use.
 
 - [Build a Douyin creator shortlist](creator-shortlist/SKILL.md)
 - [Compare brand mentions across platforms](competitor-monitor/SKILL.md)
 - [Summarize recent WeChat articles](wechat-brief/SKILL.md)
 - [Analyze Xiaohongshu comment themes](comment-themes/SKILL.md)
+
+- [小红书选题 · Research Xiaohongshu notes by topic](rednote-note-research/SKILL.md)
+- [小红书达人预算 · Compare Xiaohongshu creator quotes against a campaign budget](rednote-creator-budget/SKILL.md)
+- [抖音热点简报 · Turn a Douyin trend board into an editorial brief](douyin-trend-brief/SKILL.md)
+- [抖音视频复盘 · Review engagement on one public Douyin video](douyin-video-review/SKILL.md)
+- [视频号内容调研 · Find relevant WeChat Channels videos for a topic](wechat-channels-scan/SKILL.md)
+- [TikTok 内容形式分析 · Compare TikTok video formats for a keyword](tiktok-format-scan/SKILL.md)
+- [X 品牌舆情 · Review recent public X posts mentioning a brand](x-mentions-brief/SKILL.md)
+- [B站教程路线 · Map Bilibili tutorials to a learning path](bilibili-tutorial-map/SKILL.md)
 
 中文示例：请帮我找做新能源汽车测评的达人。先列出查询方式和单页费用，等我确认后再查询。
 

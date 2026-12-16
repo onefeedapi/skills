@@ -6,7 +6,7 @@
     {
       "name": "onefeedapi",
       "source": "./",
-      "description": "Four social research workflows for OneFeedAPI MCP."
+      "description": "Twelve social research workflows for OneFeedAPI MCP."
     }
   ]
 }

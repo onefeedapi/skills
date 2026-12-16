@@ -1,8 +1,23 @@
 {
   "name": "onefeedapi",
-  "version": "1.0.0",
-  "description": "Plan social research with OneFeedAPI MCP. Compare brands, shortlist creators, analyze comments and summarize WeChat articles.",
-  "author": { "name": "OneFeedAPI" },
+  "version": "1.1.0",
+  "description": "Plan and run twelve budget-limited social research workflows with OneFeedAPI MCP.",
+  "author": {
+    "name": "OneFeedAPI"
+  },
   "homepage": "https://onefeedapi.com/mcp/",
-  "skills": ["./comment-themes", "./competitor-monitor", "./creator-shortlist", "./wechat-brief"]
+  "skills": [
+    "./comment-themes",
+    "./competitor-monitor",
+    "./creator-shortlist",
+    "./wechat-brief",
+    "./rednote-note-research",
+    "./rednote-creator-budget",
+    "./douyin-trend-brief",
+    "./douyin-video-review",
+    "./wechat-channels-scan",
+    "./tiktok-format-scan",
+    "./x-mentions-brief",
+    "./bilibili-tutorial-map"
+  ]
 }
