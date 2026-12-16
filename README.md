@@ -4,11 +4,11 @@
 
 Try this first: “Find the Xiaohongshu note search operation and explain its parameters. Stop before calling it.” This checks discovery without spending credits.
 
-## Claude Code · 安装十二个技能
+## Claude Code · 安装二十四个技能
 
-Run these commands in Claude Code to add the OneFeedAPI community marketplace and install all twelve workflows. Connect [OneFeedAPI MCP](https://onefeedapi.com/mcp/) separately before using the tools.
+Run these commands in Claude Code to add the OneFeedAPI community marketplace and install all 24 workflows. Connect [OneFeedAPI MCP](https://onefeedapi.com/mcp/) separately before using the tools.
 
-在 Claude Code 中依次执行以下命令。插件只安装十二个技能，使用前请另行[连接 MCP](https://onefeedapi.com/zh/mcp/)。
+在 Claude Code 中依次执行以下命令。插件只安装二十四个技能，使用前请另行[连接 MCP](https://onefeedapi.com/zh/mcp/)。
 
 ```text
 /plugin marketplace add onefeedapi/skills
@@ -22,7 +22,7 @@ Try `/onefeedapi:competitor-monitor` with the prompt below to preview a comparis
 
 ## Install in Cursor · 安装到当前项目
 
-From your project directory, preview the twelve skills and install the competitor monitor. Review the instructions before enabling it.
+From your project directory, preview the 24 skills and install the competitor monitor. Review the instructions before enabling it.
 
 ```sh
 npx skills add onefeedapi/skills --list
@@ -37,7 +37,7 @@ The preview should propose at most four first-page queries for two brands on two
 
 ## Available workflows · 可选任务
 
-Twelve research workflows for MCP-enabled assistants. Configure https://onefeedapi.com/mcp first. Copy a selected directory into your client's skills directory or use its SKILL.md as a manual workflow. Review permissions and spending caps before use.
+24 research workflows for MCP-enabled assistants. Configure https://onefeedapi.com/mcp first. Copy a selected directory into your client's skills directory or use its SKILL.md as a manual workflow. Review permissions and spending caps before use.
 
 - [Build a Douyin creator shortlist](creator-shortlist/SKILL.md)
 - [Compare brand mentions across platforms](competitor-monitor/SKILL.md)
@@ -52,6 +52,19 @@ Twelve research workflows for MCP-enabled assistants. Configure https://onefeeda
 - [TikTok 内容形式分析 · Compare TikTok video formats for a keyword](tiktok-format-scan/SKILL.md)
 - [X 品牌舆情 · Review recent public X posts mentioning a brand](x-mentions-brief/SKILL.md)
 - [B站教程路线 · Map Bilibili tutorials to a learning path](bilibili-tutorial-map/SKILL.md)
+
+- [YouTube 频道筛选 · Find YouTube channels for a research topic](youtube-channel-discovery/SKILL.md)
+- [Reddit 用户痛点 · Map user problems in public Reddit discussions](reddit-problem-map/SKILL.md)
+- [知乎问题调研 · Discover questions and content gaps on Zhihu](zhihu-question-discovery/SKILL.md)
+- [微博事件时间线 · Build a timeline of public Weibo mentions](weibo-event-timeline/SKILL.md)
+- [快手视频标题分析 · Compare Kuaishou title hooks by topic](kuaishou-video-hooks/SKILL.md)
+- [抖音评论 FAQ · Turn public Douyin video comments into a product FAQ](douyin-comment-faq/SKILL.md)
+- [Instagram 评论分拣 · Triage Instagram post comments into support queues](instagram-feedback-triage/SKILL.md)
+- [LinkedIn 行业观察 · Compare LinkedIn industry announcements](linkedin-topic-brief/SKILL.md)
+- [Pinterest 灵感板 · Organize Pinterest pins into a design reference board](pinterest-moodboard/SKILL.md)
+- [Threads 讨论脉络 · Group public Threads posts by viewpoint](threads-conversation-map/SKILL.md)
+- [TikTok Shop 商品比价 · Compare TikTok Shop listing prices for one product](tiktok-product-scan/SKILL.md)
+- [公众号同名账号核对 · Disambiguate WeChat Official Accounts by name](wechat-account-finder/SKILL.md)
 
 中文示例：请帮我找做新能源汽车测评的达人。先列出查询方式和单页费用，等我确认后再查询。
 
