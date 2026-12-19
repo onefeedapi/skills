@@ -4,11 +4,11 @@
 
 Try this first: “Find the Xiaohongshu note search operation and explain its parameters. Stop before calling it.” This checks discovery without spending credits.
 
-## Claude Code · 安装二十四个技能
+## Claude Code · 安装二十九个技能
 
-Run these commands in Claude Code to add the OneFeedAPI community marketplace and install all 24 workflows. Connect [OneFeedAPI MCP](https://onefeedapi.com/mcp/) separately before using the tools.
+Run these commands in Claude Code to add the OneFeedAPI community marketplace and install all 29 workflows. Connect [OneFeedAPI MCP](https://onefeedapi.com/mcp/) separately before using the tools.
 
-在 Claude Code 中依次执行以下命令。插件只安装二十四个技能，使用前请另行[连接 MCP](https://onefeedapi.com/zh/mcp/)。
+在 Claude Code 中依次执行以下命令。插件只安装二十九个技能，使用前请另行[连接 MCP](https://onefeedapi.com/zh/mcp/)。
 
 ```text
 /plugin marketplace add onefeedapi/skills
@@ -22,7 +22,7 @@ Try `/onefeedapi:competitor-monitor` with the prompt below to preview a comparis
 
 ## Install in Cursor · 安装到当前项目
 
-From your project directory, preview the 24 skills and install the competitor monitor. Review the instructions before enabling it.
+From your project directory, preview the 29 skills and install the competitor monitor. Review the instructions before enabling it.
 
 ```sh
 npx skills add onefeedapi/skills --list
@@ -37,7 +37,13 @@ The preview should propose at most four first-page queries for two brands on two
 
 ## Available workflows · 可选任务
 
-24 research workflows for MCP-enabled assistants. Configure https://onefeedapi.com/mcp first. Copy a selected directory into your client's skills directory or use its SKILL.md as a manual workflow. Review permissions and spending caps before use.
+29 research workflows for MCP-enabled assistants. Configure https://onefeedapi.com/mcp first. Copy a selected directory into your client's skills directory or use its SKILL.md as a manual workflow. Review permissions and spending caps before use.
+
+- [视频号转文字与时间戳](wechat-channels-transcript/SKILL.md) · Turn a public WeChat Channels link into a timestamped transcript or resume an existing job.
+- [抖音星图达人内容匹配](xingtu-content-fit/SKILL.md) · Evaluate a Douyin Xingtu creator’s topic mix against a campaign brief before committing spend.
+- [小红书蒲公英成本趋势](pgy-cost-trend/SKILL.md) · Check whether creator collaboration costs changed across comparable RedNote Pugongying periods.
+- [抖音巨量算数关键词趋势](douyin-keyword-index/SKILL.md) · Compare the search and composite indices of Douyin keywords over a fixed date range.
+- [B站弹幕反馈复盘](bilibili-danmaku-review/SKILL.md) · Review a Bilibili video’s public danmaku for recurring questions and confusing sections.
 
 - [Build a Douyin creator shortlist](creator-shortlist/SKILL.md)
 - [Compare brand mentions across platforms](competitor-monitor/SKILL.md)
