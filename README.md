@@ -73,3 +73,9 @@ Each workflow requires a budget check. Discovery is free. Live data queries may 
 [Docs](https://onefeedapi.com/docs/?utm_source=github&utm_medium=referral&utm_campaign=skills) · [中文文档](https://onefeedapi.com/zh/docs/?utm_source=github&utm_medium=referral&utm_campaign=skills) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=skills) · [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=skills)
 
 Contact: support@onefeedapi.com
+
+**[选题调研还是用户反馈](https://onefeedapi.com/zh/integrations/workbuddy/?utm_source=github&utm_medium=referral&utm_campaign=skills&utm_content=field_note)**
+
+不知道该写什么时用 rednote-note-research 找主题。有具体抖音视频时用 douyin-comment-faq 整理用户提问。
+
+Start with a topic for RedNote research or a video ID for a Douyin FAQ.
