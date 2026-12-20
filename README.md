@@ -2,6 +2,38 @@
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
 
+## 按需安装 · Install one skill
+
+在项目目录选择下表中的一个技能名。安装不会发起数据查询。使用已有数据可离线分析，实时查询须另行确认费用。
+
+Choose one skill name below and run the command in your project. Installation does not query social platforms. Use saved data offline or approve a separate budget for a live query.
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-article-archive
+```
+
+| 任务 | --skill | 接口 |
+|---|---|---|
+| [公众号文章批量导出 Markdown 和 CSV · Archive WeChat articles to Markdown and CSV](wechat-article-archive/SKILL.md) | `wechat-article-archive` | [中文](https://onefeedapi.com/zh/apis/wechat_mp/articles/export/) [EN](https://onefeedapi.com/apis/wechat_mp/articles/export/) |
+| [公众号文章阅读与分享表现 · Measure WeChat article engagement](wechat-article-engagement/SKILL.md) | `wechat-article-engagement` | [中文](https://onefeedapi.com/zh/apis/wechat_mp/articles/metrics/) [EN](https://onefeedapi.com/apis/wechat_mp/articles/metrics/) |
+| [视频号评论购买咨询分类 · Identify buying questions in WeChat Channels comments](wechat-channels-buying-questions/SKILL.md) | `wechat-channels-buying-questions` | [中文](https://onefeedapi.com/zh/apis/wechat_channels/videos/comments/list/) [EN](https://onefeedapi.com/apis/wechat_channels/videos/comments/list/) |
+| [抖音账号作品清单与发布频率 · Audit a Douyin account’s posting cadence](douyin-posting-cadence/SKILL.md) | `douyin-posting-cadence` | [中文](https://onefeedapi.com/zh/apis/douyin/users/videos/list/) [EN](https://onefeedapi.com/apis/douyin/users/videos/list/) |
+| [抖音星图达人粉丝画像匹配 · Check Douyin Xingtu audience fit](xingtu-audience-fit/SKILL.md) | `xingtu-audience-fit` | [中文](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/audience/get/) [EN](https://onefeedapi.com/apis/douyin/xingtu/creators/audience/get/) |
+| [小红书蒲公英涨粉趋势复盘 · Review RedNote creator follower growth](pgy-follower-growth/SKILL.md) | `pgy-follower-growth` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/followers/history/) [EN](https://onefeedapi.com/apis/xiaohongshu/pgy/creators/followers/history/) |
+| [小红书蒲公英种草热门笔记选题 · Explore RedNote product seeding trends](rednote-seeding-board/SKILL.md) | `rednote-seeding-board` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/notes/trending/) [EN](https://onefeedapi.com/apis/xiaohongshu/pgy/notes/trending/) |
+| [抖音巨量算数关联词选题 · Separate Douyin search and content associations](douyin-related-keywords/SKILL.md) | `douyin-related-keywords` | [中文](https://onefeedapi.com/zh/apis/douyin/index/keywords/related/) [EN](https://onefeedapi.com/apis/douyin/index/keywords/related/) |
+| [B站视频评论勘误清单 · Extract correction requests from Bilibili comments](bilibili-comment-errata/SKILL.md) | `bilibili-comment-errata` | [中文](https://onefeedapi.com/zh/apis/bilibili/videos/comments/list/) [EN](https://onefeedapi.com/apis/bilibili/videos/comments/list/) |
+| [YouTube 评论字幕与语言需求 · Prioritize YouTube subtitle requests](youtube-comment-localization/SKILL.md) | `youtube-comment-localization` | [中文](https://onefeedapi.com/zh/apis/youtube/videos/comments/list/) [EN](https://onefeedapi.com/apis/youtube/videos/comments/list/) |
+| [微信指数热点异常日分析 · Find spikes in the WeChat Index](wechat-index-spikes/SKILL.md) | `wechat-index-spikes` | [中文](https://onefeedapi.com/zh/apis/wechat/index/keywords/history/) [EN](https://onefeedapi.com/apis/wechat/index/keywords/history/) |
+
+其他常用技能
+
+- [`wechat-channels-transcript`](wechat-channels-transcript/SKILL.md)
+- [`xingtu-content-fit`](xingtu-content-fit/SKILL.md)
+- [`pgy-cost-trend`](pgy-cost-trend/SKILL.md)
+- [`douyin-keyword-index`](douyin-keyword-index/SKILL.md)
+- [`bilibili-danmaku-review`](bilibili-danmaku-review/SKILL.md)
+
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=skills&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=skills&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=skills&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=skills&utm_content=readme_en)
 
 评论分析从一篇笔记开始。让助手列出样本数和未能分类的评论，再挑出有证据支持的问题。需要比较两组笔记时，先固定时间范围和每篇取样页数。
@@ -37,7 +69,7 @@ Try this first: “Find the Xiaohongshu note search operation and explain its pa
 
 ## Claude Code · 安装二十九个技能
 
-Run these commands in Claude Code to add the OneFeedAPI community marketplace and install all 29 workflows. Connect [OneFeedAPI MCP](https://onefeedapi.com/mcp/) separately before using the tools.
+Run these commands in Claude Code to add the OneFeedAPI community marketplace and install all 40 workflows. Connect [OneFeedAPI MCP](https://onefeedapi.com/mcp/) separately before using the tools.
 
 在 Claude Code 中依次执行以下命令。插件只安装二十九个技能，使用前请另行[连接 MCP](https://onefeedapi.com/zh/mcp/)。
 
@@ -53,7 +85,7 @@ Try `/onefeedapi:competitor-monitor` with the prompt below to preview a comparis
 
 ## Install in Cursor · 安装到当前项目
 
-From your project directory, preview the 29 skills and install the competitor monitor. Review the instructions before enabling it.
+From your project directory, preview the 40 skills and install the competitor monitor. Review the instructions before enabling it.
 
 ```sh
 npx skills add onefeedapi/skills --list
@@ -68,7 +100,7 @@ The preview should propose at most four first-page queries for two brands on two
 
 ## Available workflows · 可选任务
 
-29 research workflows for MCP-enabled assistants. Configure https://onefeedapi.com/mcp first. Copy a selected directory into your client's skills directory or use its SKILL.md as a manual workflow. Review permissions and spending caps before use.
+40 research workflows for MCP-enabled assistants. Configure https://onefeedapi.com/mcp first. Copy a selected directory into your client's skills directory or use its SKILL.md as a manual workflow. Review permissions and spending caps before use.
 
 - [视频号转文字与时间戳](wechat-channels-transcript/SKILL.md) · Turn a public WeChat Channels link into a timestamped transcript or resume an existing job.
 - [抖音星图达人内容匹配](xingtu-content-fit/SKILL.md) · Evaluate a Douyin Xingtu creator’s topic mix against a campaign brief before committing spend.

@@ -2,6 +2,36 @@
 
 [English](README.en.md) · [OneFeedAPI](README.md)
 
+## 按需安装单个技能
+
+在项目目录选择下表中的一个技能名。安装不会发起数据查询。使用已有数据可离线分析，实时查询须另行确认费用。
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-article-archive
+```
+
+| 任务 | --skill | 接口 |
+|---|---|---|
+| [公众号文章批量导出 Markdown 和 CSV](wechat-article-archive/SKILL.md) | `wechat-article-archive` | [中文](https://onefeedapi.com/zh/apis/wechat_mp/articles/export/) |
+| [公众号文章阅读与分享表现](wechat-article-engagement/SKILL.md) | `wechat-article-engagement` | [中文](https://onefeedapi.com/zh/apis/wechat_mp/articles/metrics/) |
+| [视频号评论购买咨询分类](wechat-channels-buying-questions/SKILL.md) | `wechat-channels-buying-questions` | [中文](https://onefeedapi.com/zh/apis/wechat_channels/videos/comments/list/) |
+| [抖音账号作品清单与发布频率](douyin-posting-cadence/SKILL.md) | `douyin-posting-cadence` | [中文](https://onefeedapi.com/zh/apis/douyin/users/videos/list/) |
+| [抖音星图达人粉丝画像匹配](xingtu-audience-fit/SKILL.md) | `xingtu-audience-fit` | [中文](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/audience/get/) |
+| [小红书蒲公英涨粉趋势复盘](pgy-follower-growth/SKILL.md) | `pgy-follower-growth` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/followers/history/) |
+| [小红书蒲公英种草热门笔记选题](rednote-seeding-board/SKILL.md) | `rednote-seeding-board` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/notes/trending/) |
+| [抖音巨量算数关联词选题](douyin-related-keywords/SKILL.md) | `douyin-related-keywords` | [中文](https://onefeedapi.com/zh/apis/douyin/index/keywords/related/) |
+| [B站视频评论勘误清单](bilibili-comment-errata/SKILL.md) | `bilibili-comment-errata` | [中文](https://onefeedapi.com/zh/apis/bilibili/videos/comments/list/) |
+| [YouTube 评论字幕与语言需求](youtube-comment-localization/SKILL.md) | `youtube-comment-localization` | [中文](https://onefeedapi.com/zh/apis/youtube/videos/comments/list/) |
+| [微信指数热点异常日分析](wechat-index-spikes/SKILL.md) | `wechat-index-spikes` | [中文](https://onefeedapi.com/zh/apis/wechat/index/keywords/history/) |
+
+其他常用技能
+
+- [`wechat-channels-transcript`](wechat-channels-transcript/SKILL.md)
+- [`xingtu-content-fit`](xingtu-content-fit/SKILL.md)
+- [`pgy-cost-trend`](pgy-cost-trend/SKILL.md)
+- [`douyin-keyword-index`](douyin-keyword-index/SKILL.md)
+- [`bilibili-danmaku-review`](bilibili-danmaku-review/SKILL.md)
+
 评论分析从一篇笔记开始。让助手列出样本数和未能分类的评论，再挑出有证据支持的问题。需要比较两组笔记时，先固定时间范围和每篇取样页数。
 
 ## 示例与结果核对
