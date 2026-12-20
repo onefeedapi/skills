@@ -25,6 +25,26 @@ npx skills add onefeedapi/skills --skill wechat-article-archive
 | [B站视频评论勘误清单 · Extract correction requests from Bilibili comments](bilibili-comment-errata/SKILL.md) | `bilibili-comment-errata` | [中文](https://onefeedapi.com/zh/apis/bilibili/videos/comments/list/) [EN](https://onefeedapi.com/apis/bilibili/videos/comments/list/) |
 | [YouTube 评论字幕与语言需求 · Prioritize YouTube subtitle requests](youtube-comment-localization/SKILL.md) | `youtube-comment-localization` | [中文](https://onefeedapi.com/zh/apis/youtube/videos/comments/list/) [EN](https://onefeedapi.com/apis/youtube/videos/comments/list/) |
 | [微信指数热点异常日分析 · Find spikes in the WeChat Index](wechat-index-spikes/SKILL.md) | `wechat-index-spikes` | [中文](https://onefeedapi.com/zh/apis/wechat/index/keywords/history/) [EN](https://onefeedapi.com/apis/wechat/index/keywords/history/) |
+| [小红书蒲公英搜索趋势与笔记供给 · Compare RedNote search trends with publishing activity](pgy-demand-trend/SKILL.md) | `pgy-demand-trend` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/keywords/history/) [EN](https://onefeedapi.com/apis/xiaohongshu/pgy/keywords/history/) |
+| [蒲公英前后序搜索词分析 · Map RedNote searches before and after a product query](pgy-search-journey/SKILL.md) | `pgy-search-journey` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/keywords/related/) [EN](https://onefeedapi.com/apis/xiaohongshu/pgy/keywords/related/) |
+| [蒲公英相似达人候选清单 · Build a shortlist of similar RedNote creators](pgy-creator-alternatives/SKILL.md) | `pgy-creator-alternatives` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/related/) [EN](https://onefeedapi.com/apis/xiaohongshu/pgy/creators/related/) |
+| [小红书商品分规格差评分析 · Compare RedNote product complaints by variant](rednote-review-variants/SKILL.md) | `rednote-review-variants` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/shop/products/reviews/list/) [EN](https://onefeedapi.com/apis/xiaohongshu/shop/products/reviews/list/) |
+| [小红书图文笔记逐图文字提取 · Extract text from RedNote note images in order](rednote-image-ocr/SKILL.md) | `rednote-image-ocr` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/notes/text/get/) [EN](https://onefeedapi.com/apis/xiaohongshu/notes/text/get/) |
+| [小红书主页置顶笔记复盘 · Audit pinned RedNote posts against recent notes](rednote-pinned-audit/SKILL.md) | `rednote-pinned-audit` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/users/notes/list/) [EN](https://onefeedapi.com/apis/xiaohongshu/users/notes/list/) |
+| [星图达人合作报价对比 · Compare Douyin Xingtu collaboration rate cards](xingtu-rate-card/SKILL.md) | `xingtu-rate-card` | [中文](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/rates/get/) [EN](https://onefeedapi.com/apis/douyin/xingtu/creators/rates/get/) |
+| [抖音星图带货表现解读 · Interpret Xingtu commerce performance ranges](xingtu-commerce-report/SKILL.md) | `xingtu-commerce-report` | [中文](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/conversion/get/) [EN](https://onefeedapi.com/apis/douyin/xingtu/creators/conversion/get/) |
+| [抖音星图视频完播率复盘 · Assess completion of a sponsored Douyin video](xingtu-completion-audit/SKILL.md) | `xingtu-completion-audit` | [中文](https://onefeedapi.com/zh/apis/douyin/xingtu/videos/get/) [EN](https://onefeedapi.com/apis/douyin/xingtu/videos/get/) |
+| [巨量算数关键词人群 TGI · Interpret Douyin keyword audience affinity](douyin-keyword-tgi/SKILL.md) | `douyin-keyword-tgi` | [中文](https://onefeedapi.com/zh/apis/douyin/index/keywords/audience/get/) [EN](https://onefeedapi.com/apis/douyin/index/keywords/audience/get/) |
+| [抖音视频批量播放量核对 · Reconcile bulk Douyin video metrics](douyin-batch-metrics/SKILL.md) | `douyin-batch-metrics` | [中文](https://onefeedapi.com/zh/apis/douyin/videos/metrics/batch/) [EN](https://onefeedapi.com/apis/douyin/videos/metrics/batch/) |
+| [抖音直播间开播状态核对 · Check which Douyin creators are currently live](douyin-live-check/SKILL.md) | `douyin-live-check` | [中文](https://onefeedapi.com/zh/apis/douyin/lives/search/) [EN](https://onefeedapi.com/apis/douyin/lives/search/) |
+| [公众号近三日热门文章选题 · Analyze recent trending WeChat articles](wechat-trending-brief/SKILL.md) | `wechat-trending-brief` | [中文](https://onefeedapi.com/zh/apis/wechat_mp/articles/trending/) [EN](https://onefeedapi.com/apis/wechat_mp/articles/trending/) |
+| [公众号精选留言追问整理 · Extract follow-up questions from curated WeChat comments](wechat-editorial-questions/SKILL.md) | `wechat-editorial-questions` | [中文](https://onefeedapi.com/zh/apis/wechat_mp/articles/comments/list/) [EN](https://onefeedapi.com/apis/wechat_mp/articles/comments/list/) |
+| [视频号直播回放排期复盘 · Review a WeChat Channels replay schedule](wechat-replay-schedule/SKILL.md) | `wechat-replay-schedule` | [中文](https://onefeedapi.com/zh/apis/wechat_channels/users/live_replays/list/) [EN](https://onefeedapi.com/apis/wechat_channels/users/live_replays/list/) |
+| [视频号合集课程目录 · Build a WeChat Channels series index](wechat-series-index/SKILL.md) | `wechat-series-index` | [中文](https://onefeedapi.com/zh/apis/wechat_channels/collections/videos/list/) [EN](https://onefeedapi.com/apis/wechat_channels/collections/videos/list/) |
+| [视频号互动数据快照对账 · Compare WeChat Channels engagement snapshots](wechat-channels-snapshot/SKILL.md) | `wechat-channels-snapshot` | [中文](https://onefeedapi.com/zh/apis/wechat_channels/videos/metrics/) [EN](https://onefeedapi.com/apis/wechat_channels/videos/metrics/) |
+| [微博转发观点分析 · Distinguish Weibo repost commentary from quoted text](weibo-repost-context/SKILL.md) | `weibo-repost-context` | [中文](https://onefeedapi.com/zh/apis/weibo/posts/reposts/list/) [EN](https://onefeedapi.com/apis/weibo/posts/reposts/list/) |
+| [B站热门视频收藏与投币对比 · Compare saves and coins across trending Bilibili videos](bilibili-save-signals/SKILL.md) | `bilibili-save-signals` | [中文](https://onefeedapi.com/zh/apis/bilibili/videos/trending/) [EN](https://onefeedapi.com/apis/bilibili/videos/trending/) |
+| [YouTube 社区帖子互动形式分析 · Audit formats in YouTube community posts](youtube-community-poll/SKILL.md) | `youtube-community-poll` | [中文](https://onefeedapi.com/zh/apis/youtube/channels/posts/list/) [EN](https://onefeedapi.com/apis/youtube/channels/posts/list/) |
 
 其他常用技能
 
@@ -69,7 +89,7 @@ Try this first: “Find the Xiaohongshu note search operation and explain its pa
 
 ## Claude Code · 安装二十九个技能
 
-Run these commands in Claude Code to add the OneFeedAPI community marketplace and install all 40 workflows. Connect [OneFeedAPI MCP](https://onefeedapi.com/mcp/) separately before using the tools.
+Run these commands in Claude Code to add the OneFeedAPI community marketplace and install all 60 workflows. Connect [OneFeedAPI MCP](https://onefeedapi.com/mcp/) separately before using the tools.
 
 在 Claude Code 中依次执行以下命令。插件只安装二十九个技能，使用前请另行[连接 MCP](https://onefeedapi.com/zh/mcp/)。
 
@@ -85,7 +105,7 @@ Try `/onefeedapi:competitor-monitor` with the prompt below to preview a comparis
 
 ## Install in Cursor · 安装到当前项目
 
-From your project directory, preview the 40 skills and install the competitor monitor. Review the instructions before enabling it.
+From your project directory, preview the 60 skills and install the competitor monitor. Review the instructions before enabling it.
 
 ```sh
 npx skills add onefeedapi/skills --list
@@ -100,7 +120,7 @@ The preview should propose at most four first-page queries for two brands on two
 
 ## Available workflows · 可选任务
 
-40 research workflows for MCP-enabled assistants. Configure https://onefeedapi.com/mcp first. Copy a selected directory into your client's skills directory or use its SKILL.md as a manual workflow. Review permissions and spending caps before use.
+60 research workflows for MCP-enabled assistants. Configure https://onefeedapi.com/mcp first. Copy a selected directory into your client's skills directory or use its SKILL.md as a manual workflow. Review permissions and spending caps before use.
 
 - [视频号转文字与时间戳](wechat-channels-transcript/SKILL.md) · Turn a public WeChat Channels link into a timestamped transcript or resume an existing job.
 - [抖音星图达人内容匹配](xingtu-content-fit/SKILL.md) · Evaluate a Douyin Xingtu creator’s topic mix against a campaign brief before committing spend.

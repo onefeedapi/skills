@@ -23,6 +23,26 @@ npx skills add onefeedapi/skills --skill wechat-article-archive
 | [Extract correction requests from Bilibili comments](bilibili-comment-errata/SKILL.md) | `bilibili-comment-errata` |  [EN](https://onefeedapi.com/apis/bilibili/videos/comments/list/) |
 | [Prioritize YouTube subtitle requests](youtube-comment-localization/SKILL.md) | `youtube-comment-localization` |  [EN](https://onefeedapi.com/apis/youtube/videos/comments/list/) |
 | [Find spikes in the WeChat Index](wechat-index-spikes/SKILL.md) | `wechat-index-spikes` |  [EN](https://onefeedapi.com/apis/wechat/index/keywords/history/) |
+| [Compare RedNote search trends with publishing activity](pgy-demand-trend/SKILL.md) | `pgy-demand-trend` |  [EN](https://onefeedapi.com/apis/xiaohongshu/pgy/keywords/history/) |
+| [Map RedNote searches before and after a product query](pgy-search-journey/SKILL.md) | `pgy-search-journey` |  [EN](https://onefeedapi.com/apis/xiaohongshu/pgy/keywords/related/) |
+| [Build a shortlist of similar RedNote creators](pgy-creator-alternatives/SKILL.md) | `pgy-creator-alternatives` |  [EN](https://onefeedapi.com/apis/xiaohongshu/pgy/creators/related/) |
+| [Compare RedNote product complaints by variant](rednote-review-variants/SKILL.md) | `rednote-review-variants` |  [EN](https://onefeedapi.com/apis/xiaohongshu/shop/products/reviews/list/) |
+| [Extract text from RedNote note images in order](rednote-image-ocr/SKILL.md) | `rednote-image-ocr` |  [EN](https://onefeedapi.com/apis/xiaohongshu/notes/text/get/) |
+| [Audit pinned RedNote posts against recent notes](rednote-pinned-audit/SKILL.md) | `rednote-pinned-audit` |  [EN](https://onefeedapi.com/apis/xiaohongshu/users/notes/list/) |
+| [Compare Douyin Xingtu collaboration rate cards](xingtu-rate-card/SKILL.md) | `xingtu-rate-card` |  [EN](https://onefeedapi.com/apis/douyin/xingtu/creators/rates/get/) |
+| [Interpret Xingtu commerce performance ranges](xingtu-commerce-report/SKILL.md) | `xingtu-commerce-report` |  [EN](https://onefeedapi.com/apis/douyin/xingtu/creators/conversion/get/) |
+| [Assess completion of a sponsored Douyin video](xingtu-completion-audit/SKILL.md) | `xingtu-completion-audit` |  [EN](https://onefeedapi.com/apis/douyin/xingtu/videos/get/) |
+| [Interpret Douyin keyword audience affinity](douyin-keyword-tgi/SKILL.md) | `douyin-keyword-tgi` |  [EN](https://onefeedapi.com/apis/douyin/index/keywords/audience/get/) |
+| [Reconcile bulk Douyin video metrics](douyin-batch-metrics/SKILL.md) | `douyin-batch-metrics` |  [EN](https://onefeedapi.com/apis/douyin/videos/metrics/batch/) |
+| [Check which Douyin creators are currently live](douyin-live-check/SKILL.md) | `douyin-live-check` |  [EN](https://onefeedapi.com/apis/douyin/lives/search/) |
+| [Analyze recent trending WeChat articles](wechat-trending-brief/SKILL.md) | `wechat-trending-brief` |  [EN](https://onefeedapi.com/apis/wechat_mp/articles/trending/) |
+| [Extract follow-up questions from curated WeChat comments](wechat-editorial-questions/SKILL.md) | `wechat-editorial-questions` |  [EN](https://onefeedapi.com/apis/wechat_mp/articles/comments/list/) |
+| [Review a WeChat Channels replay schedule](wechat-replay-schedule/SKILL.md) | `wechat-replay-schedule` |  [EN](https://onefeedapi.com/apis/wechat_channels/users/live_replays/list/) |
+| [Build a WeChat Channels series index](wechat-series-index/SKILL.md) | `wechat-series-index` |  [EN](https://onefeedapi.com/apis/wechat_channels/collections/videos/list/) |
+| [Compare WeChat Channels engagement snapshots](wechat-channels-snapshot/SKILL.md) | `wechat-channels-snapshot` |  [EN](https://onefeedapi.com/apis/wechat_channels/videos/metrics/) |
+| [Distinguish Weibo repost commentary from quoted text](weibo-repost-context/SKILL.md) | `weibo-repost-context` |  [EN](https://onefeedapi.com/apis/weibo/posts/reposts/list/) |
+| [Compare saves and coins across trending Bilibili videos](bilibili-save-signals/SKILL.md) | `bilibili-save-signals` |  [EN](https://onefeedapi.com/apis/bilibili/videos/trending/) |
+| [Audit formats in YouTube community posts](youtube-community-poll/SKILL.md) | `youtube-community-poll` |  [EN](https://onefeedapi.com/apis/youtube/channels/posts/list/) |
 
 More workflows
 

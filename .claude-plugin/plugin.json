@@ -1,7 +1,7 @@
 {
   "name": "onefeedapi",
-  "version": "1.4.0",
-  "description": "Plan and run 40 budget-limited social research workflows with OneFeedAPI MCP.",
+  "version": "1.5.0",
+  "description": "Plan and run 60 budget-limited social research workflows with OneFeedAPI MCP.",
   "author": {
     "name": "OneFeedAPI"
   },
@@ -46,6 +46,26 @@
     "./douyin-related-keywords",
     "./bilibili-comment-errata",
     "./youtube-comment-localization",
-    "./wechat-index-spikes"
+    "./wechat-index-spikes",
+    "./pgy-demand-trend",
+    "./pgy-search-journey",
+    "./pgy-creator-alternatives",
+    "./rednote-review-variants",
+    "./rednote-image-ocr",
+    "./rednote-pinned-audit",
+    "./xingtu-rate-card",
+    "./xingtu-commerce-report",
+    "./xingtu-completion-audit",
+    "./douyin-keyword-tgi",
+    "./douyin-batch-metrics",
+    "./douyin-live-check",
+    "./wechat-trending-brief",
+    "./wechat-editorial-questions",
+    "./wechat-replay-schedule",
+    "./wechat-series-index",
+    "./wechat-channels-snapshot",
+    "./weibo-repost-context",
+    "./bilibili-save-signals",
+    "./youtube-community-poll"
   ]
 }
