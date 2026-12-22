@@ -25,4 +25,6 @@ description: "Find spikes in the WeChat Index with OneFeedAPI MCP. Use for 微�
 
 前七天中位数 80，当日 200，指数是基线的 2.5 倍。指数不等于搜索次数。
 
-[接口参数](https://onefeedapi.com/zh/apis/wechat/index/keywords/history/) · [API reference](https://onefeedapi.com/apis/wechat/index/keywords/history/)
+[接口参数](https://onefeedapi.com/zh/apis/wechat/index/keywords/history/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-index-spikes) · [API reference](https://onefeedapi.com/apis/wechat/index/keywords/history/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-index-spikes)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-index-spikes)

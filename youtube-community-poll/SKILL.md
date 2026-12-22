@@ -25,4 +25,6 @@ description: "Audit formats in YouTube community posts with OneFeedAPI MCP. Use 
 
 “下期想看什么？”没有投票选项，应记为开放问题。缺少投票票数时不估参与率。
 
-[接口参数](https://onefeedapi.com/zh/apis/youtube/channels/posts/list/) · [API reference](https://onefeedapi.com/apis/youtube/channels/posts/list/)
+[接口参数](https://onefeedapi.com/zh/apis/youtube/channels/posts/list/?utm_source=skills&utm_medium=skill&utm_campaign=youtube-community-poll) · [API reference](https://onefeedapi.com/apis/youtube/channels/posts/list/?utm_source=skills&utm_medium=skill&utm_campaign=youtube-community-poll)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=youtube-community-poll)

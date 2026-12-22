@@ -25,4 +25,6 @@ description: "Identify buying questions in WeChat Channels comments with OneFeed
 
 两条评论分别为“多少钱，几天到”和“好看”，咨询占 1/2，价格和配送各一次，不能算两位买家。
 
-[接口参数](https://onefeedapi.com/zh/apis/wechat_channels/videos/comments/list/) · [API reference](https://onefeedapi.com/apis/wechat_channels/videos/comments/list/)
+[接口参数](https://onefeedapi.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-channels-buying-questions) · [API reference](https://onefeedapi.com/apis/wechat_channels/videos/comments/list/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-channels-buying-questions)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-channels-buying-questions)

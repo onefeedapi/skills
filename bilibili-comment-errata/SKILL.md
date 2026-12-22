@@ -25,4 +25,6 @@ description: "Extract correction requests from Bilibili comments with OneFeedAPI
 
 “02:14 参数写反了”记为 134 秒处待核实。“第二步看不懂”仅记为讲解建议。
 
-[接口参数](https://onefeedapi.com/zh/apis/bilibili/videos/comments/list/) · [API reference](https://onefeedapi.com/apis/bilibili/videos/comments/list/)
+[接口参数](https://onefeedapi.com/zh/apis/bilibili/videos/comments/list/?utm_source=skills&utm_medium=skill&utm_campaign=bilibili-comment-errata) · [API reference](https://onefeedapi.com/apis/bilibili/videos/comments/list/?utm_source=skills&utm_medium=skill&utm_campaign=bilibili-comment-errata)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=bilibili-comment-errata)

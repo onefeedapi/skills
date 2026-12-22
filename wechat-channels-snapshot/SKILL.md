@@ -25,4 +25,6 @@ description: "Compare WeChat Channels engagement snapshots with OneFeedAPI MCP. 
 
 收藏从 51 到 49，变化为负 2，不擅自修正为零或归因于某个用户。
 
-[接口参数](https://onefeedapi.com/zh/apis/wechat_channels/videos/metrics/) · [API reference](https://onefeedapi.com/apis/wechat_channels/videos/metrics/)
+[接口参数](https://onefeedapi.com/zh/apis/wechat_channels/videos/metrics/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-channels-snapshot) · [API reference](https://onefeedapi.com/apis/wechat_channels/videos/metrics/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-channels-snapshot)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-channels-snapshot)

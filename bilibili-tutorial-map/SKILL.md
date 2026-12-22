@@ -18,3 +18,5 @@ After explicit approval, pass the approved max_price to call for one request onl
 用标题和简介识别前置知识、基础操作和项目练习。按视频编号去重，分别给出入门、进阶、实战候选及来源。时长不明时留空，不声称已验证视频教学质量。
 
 说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。空结果或异常也可能计费。隐去联系方式、凭据和非必要个人信息。
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=bilibili-tutorial-map)

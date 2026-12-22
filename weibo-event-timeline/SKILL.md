@@ -18,3 +18,5 @@ After explicit approval, pass the approved max_price to call for one request onl
 仅对时间戳明确的帖子按时间排序并标注时区。记录样本中最早出现的说法、后续更新和相互矛盾的表述。转发不能算独立佐证。
 
 说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。空结果或异常也可能计费。隐去联系方式、凭据和非必要个人信息。
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=weibo-event-timeline)

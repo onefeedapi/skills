@@ -25,4 +25,6 @@ description: "Separate Douyin search and content associations with OneFeedAPI MC
 
 搜索组有帐篷、天幕，内容组有天幕、野餐。交集为天幕，不能把指数当成搜索次数。
 
-[接口参数](https://onefeedapi.com/zh/apis/douyin/index/keywords/related/) · [API reference](https://onefeedapi.com/apis/douyin/index/keywords/related/)
+[接口参数](https://onefeedapi.com/zh/apis/douyin/index/keywords/related/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-related-keywords) · [API reference](https://onefeedapi.com/apis/douyin/index/keywords/related/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-related-keywords)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-related-keywords)

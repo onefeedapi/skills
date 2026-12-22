@@ -18,3 +18,5 @@ After explicit approval, pass the approved max_price to call for one request onl
 区分故障反馈、询价、合作、表情互动和其他内容。按影响程度列出待复核问题与建议处理人角色，只生成回复草稿，不发送回复。
 
 说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。空结果或异常也可能计费。隐去联系方式、凭据和非必要个人信息。
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=instagram-feedback-triage)

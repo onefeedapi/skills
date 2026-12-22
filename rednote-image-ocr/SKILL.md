@@ -25,4 +25,6 @@ description: "Extract text from RedNote note images in order with OneFeedAPI MCP
 
 20 张图只覆盖前 18 张，第 2 张无文字应保留该位置并说明最后两张未处理。
 
-[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/notes/text/get/) · [API reference](https://onefeedapi.com/apis/xiaohongshu/notes/text/get/)
+[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/notes/text/get/?utm_source=skills&utm_medium=skill&utm_campaign=rednote-image-ocr) · [API reference](https://onefeedapi.com/apis/xiaohongshu/notes/text/get/?utm_source=skills&utm_medium=skill&utm_campaign=rednote-image-ocr)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=rednote-image-ocr)

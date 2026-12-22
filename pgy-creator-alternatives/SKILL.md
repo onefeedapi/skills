@@ -25,4 +25,6 @@ description: "Build a shortlist of similar RedNote creators with OneFeedAPI MCP.
 
 两条推荐编号相同仅算一位。粉丝数缺失时，即使类目吻合也不判为满足预算。
 
-[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/related/) · [API reference](https://onefeedapi.com/apis/xiaohongshu/pgy/creators/related/)
+[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/related/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-creator-alternatives) · [API reference](https://onefeedapi.com/apis/xiaohongshu/pgy/creators/related/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-creator-alternatives)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-creator-alternatives)

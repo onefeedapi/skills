@@ -25,4 +25,6 @@ description: "Compare Douyin Xingtu collaboration rate cards with OneFeedAPI MCP
 
 预算 5000，固定报价 4500 剩余 500，按成交分成的方案无法直接比较。
 
-[接口参数](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/rates/get/) · [API reference](https://onefeedapi.com/apis/douyin/xingtu/creators/rates/get/)
+[接口参数](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/rates/get/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-rate-card) · [API reference](https://onefeedapi.com/apis/douyin/xingtu/creators/rates/get/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-rate-card)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-rate-card)

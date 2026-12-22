@@ -25,4 +25,6 @@ description: "Compare RedNote search trends with publishing activity with OneFee
 
 两周日均指数从 80 到 100，笔记从 20 到 20，可报告指数增长 25%、供给持平，不能断言竞争减弱。
 
-[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/keywords/history/) · [API reference](https://onefeedapi.com/apis/xiaohongshu/pgy/keywords/history/)
+[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-demand-trend) · [API reference](https://onefeedapi.com/apis/xiaohongshu/pgy/keywords/history/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-demand-trend)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-demand-trend)

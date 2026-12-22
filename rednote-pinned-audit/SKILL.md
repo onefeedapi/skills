@@ -25,4 +25,6 @@ description: "Audit pinned RedNote posts against recent notes with OneFeedAPI MC
 
 置顶均为通勤，普通笔记 6 篇里 4 篇是徒步，可提出补一篇徒步入口，不推断曝光下降。
 
-[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/users/notes/list/) · [API reference](https://onefeedapi.com/apis/xiaohongshu/users/notes/list/)
+[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=skills&utm_medium=skill&utm_campaign=rednote-pinned-audit) · [API reference](https://onefeedapi.com/apis/xiaohongshu/users/notes/list/?utm_source=skills&utm_medium=skill&utm_campaign=rednote-pinned-audit)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=rednote-pinned-audit)

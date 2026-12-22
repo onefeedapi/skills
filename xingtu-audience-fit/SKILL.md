@@ -25,4 +25,6 @@ description: "Check Douyin Xingtu audience fit with OneFeedAPI MCP. Use for 抖�
 
 某年龄组占 60%，目标地区占 40%，无法确定两者同时满足的比例，不能直接相乘得出 24%。
 
-[接口参数](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/audience/get/) · [API reference](https://onefeedapi.com/apis/douyin/xingtu/creators/audience/get/)
+[接口参数](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/audience/get/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-audience-fit) · [API reference](https://onefeedapi.com/apis/douyin/xingtu/creators/audience/get/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-audience-fit)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-audience-fit)

@@ -25,4 +25,6 @@ description: "Archive WeChat articles to Markdown and CSV with OneFeedAPI MCP. U
 
 两篇文章都取到正文，第二篇缺评论，应交付两篇正文并标注第二篇评论未知，不能自动重试或填写零条。
 
-[接口参数](https://onefeedapi.com/zh/apis/wechat_mp/articles/export/) · [API reference](https://onefeedapi.com/apis/wechat_mp/articles/export/)
+[接口参数](https://onefeedapi.com/zh/apis/wechat_mp/articles/export/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-article-archive) · [API reference](https://onefeedapi.com/apis/wechat_mp/articles/export/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-article-archive)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-article-archive)

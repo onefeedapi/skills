@@ -25,4 +25,6 @@ description: "Prioritize YouTube subtitle requests with OneFeedAPI MCP. Use for 
 
 “Subtitles in Spanish please”计为西语字幕一次。“Great video”不计入语言需求。
 
-[接口参数](https://onefeedapi.com/zh/apis/youtube/videos/comments/list/) · [API reference](https://onefeedapi.com/apis/youtube/videos/comments/list/)
+[接口参数](https://onefeedapi.com/zh/apis/youtube/videos/comments/list/?utm_source=skills&utm_medium=skill&utm_campaign=youtube-comment-localization) · [API reference](https://onefeedapi.com/apis/youtube/videos/comments/list/?utm_source=skills&utm_medium=skill&utm_campaign=youtube-comment-localization)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=youtube-comment-localization)

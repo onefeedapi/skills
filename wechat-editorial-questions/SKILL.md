@@ -25,4 +25,6 @@ description: "Extract follow-up questions from curated WeChat comments with OneF
 
 一条“有原始数据吗”有 8 条回复，仍只计一条可见的资料请求。
 
-[接口参数](https://onefeedapi.com/zh/apis/wechat_mp/articles/comments/list/) · [API reference](https://onefeedapi.com/apis/wechat_mp/articles/comments/list/)
+[接口参数](https://onefeedapi.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-editorial-questions) · [API reference](https://onefeedapi.com/apis/wechat_mp/articles/comments/list/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-editorial-questions)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-editorial-questions)

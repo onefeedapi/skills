@@ -13,4 +13,6 @@ description: Evaluate a Douyin Xingtu creator’s topic mix against a campaign b
 
 输出“主题、原始占比、归类理由、需要补查的作品”四列，再列一个不确定因素。没有占比时仅给定性说明。内容匹配度不能推断成交率或达人报价。
 
-[接口文档](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/content_mix/get/?utm_source=skills&utm_medium=referral&utm_campaign=xingtu-content-fit)
+[接口文档](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/content_mix/get/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-content-fit)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-content-fit)

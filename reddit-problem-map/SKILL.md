@@ -18,3 +18,5 @@ After explicit approval, pass the approved max_price to call for one request onl
 先按帖子编号去重，再按困扰、已试方案、仍缺的证据分组。区分发帖人自述和转述，列出有独立帖子支持的改进建议。
 
 说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。空结果或异常也可能计费。隐去联系方式、凭据和非必要个人信息。
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=reddit-problem-map)

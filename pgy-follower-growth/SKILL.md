@@ -25,4 +25,6 @@ description: "Review RedNote creator follower growth with OneFeedAPI MCP. Use fo
 
 1 日 100、2 日 120、4 日 180。2 日净增 20，因缺 3 日不能把 60 都算给 4 日。
 
-[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/followers/history/) · [API reference](https://onefeedapi.com/apis/xiaohongshu/pgy/creators/followers/history/)
+[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/followers/history/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-follower-growth) · [API reference](https://onefeedapi.com/apis/xiaohongshu/pgy/creators/followers/history/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-follower-growth)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-follower-growth)

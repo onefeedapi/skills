@@ -18,3 +18,5 @@ After explicit approval, pass the approved max_price to call for one request onl
 按标题、标签和可见描述区分教程、开箱、对比和无法分类。每类报告样本数、代表来源和可用播放量中位数。不要声称看过视频，也不要从语言推断所在地区。
 
 说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。空结果或异常也可能计费。隐去联系方式、凭据和非必要个人信息。
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=tiktok-format-scan)

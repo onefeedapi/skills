@@ -25,4 +25,6 @@ description: "Interpret Xingtu commerce performance ranges with OneFeedAPI MCP. 
 
 播放中位数 2 万，样本 10 条，不能据此认定总播放 20 万。
 
-[接口参数](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/conversion/get/) · [API reference](https://onefeedapi.com/apis/douyin/xingtu/creators/conversion/get/)
+[接口参数](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/conversion/get/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-commerce-report) · [API reference](https://onefeedapi.com/apis/douyin/xingtu/creators/conversion/get/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-commerce-report)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-commerce-report)

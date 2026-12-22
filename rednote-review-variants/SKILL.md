@@ -25,4 +25,6 @@ description: "Compare RedNote product complaints by variant with OneFeedAPI MCP.
 
 M 码 2/4、L 码 1/2 均为一半，不能说 M 码问题率更高。
 
-[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/shop/products/reviews/list/) · [API reference](https://onefeedapi.com/apis/xiaohongshu/shop/products/reviews/list/)
+[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/shop/products/reviews/list/?utm_source=skills&utm_medium=skill&utm_campaign=rednote-review-variants) · [API reference](https://onefeedapi.com/apis/xiaohongshu/shop/products/reviews/list/?utm_source=skills&utm_medium=skill&utm_campaign=rednote-review-variants)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=rednote-review-variants)

@@ -25,4 +25,6 @@ description: "Distinguish Weibo repost commentary from quoted text with OneFeedA
 
 三条都引用同一句话，仅一条加了建议，记录一条新增建议，其余不推断立场。
 
-[接口参数](https://onefeedapi.com/zh/apis/weibo/posts/reposts/list/) · [API reference](https://onefeedapi.com/apis/weibo/posts/reposts/list/)
+[接口参数](https://onefeedapi.com/zh/apis/weibo/posts/reposts/list/?utm_source=skills&utm_medium=skill&utm_campaign=weibo-repost-context) · [API reference](https://onefeedapi.com/apis/weibo/posts/reposts/list/?utm_source=skills&utm_medium=skill&utm_campaign=weibo-repost-context)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=weibo-repost-context)

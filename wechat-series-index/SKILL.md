@@ -25,4 +25,6 @@ description: "Build a WeChat Channels series index with OneFeedAPI MCP. Use for 
 
 第 1 讲后直接出现第 3 讲，标记本页未见第 2 讲，保留原始顺序。
 
-[接口参数](https://onefeedapi.com/zh/apis/wechat_channels/collections/videos/list/) · [API reference](https://onefeedapi.com/apis/wechat_channels/collections/videos/list/)
+[接口参数](https://onefeedapi.com/zh/apis/wechat_channels/collections/videos/list/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-series-index) · [API reference](https://onefeedapi.com/apis/wechat_channels/collections/videos/list/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-series-index)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-series-index)

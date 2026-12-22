@@ -25,4 +25,6 @@ description: "Reconcile bulk Douyin video metrics with OneFeedAPI MCP. Use for �
 
 输入 101、102、101，只有 101 播放 80，唯一作品覆盖 1/2，已知合计 80。
 
-[接口参数](https://onefeedapi.com/zh/apis/douyin/videos/metrics/batch/) · [API reference](https://onefeedapi.com/apis/douyin/videos/metrics/batch/)
+[接口参数](https://onefeedapi.com/zh/apis/douyin/videos/metrics/batch/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-batch-metrics) · [API reference](https://onefeedapi.com/apis/douyin/videos/metrics/batch/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-batch-metrics)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-batch-metrics)

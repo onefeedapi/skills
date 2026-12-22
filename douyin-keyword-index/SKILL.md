@@ -13,4 +13,6 @@ description: Compare the search and composite indices of Douyin keywords over a 
 
 例：两个词分别覆盖周一至周五和周三至周日，只在周三至周五比较。指数不能当作真实搜索次数。没有共同日期就返回缺口表。
 
-[接口文档](https://onefeedapi.com/zh/apis/douyin/index/keywords/history/?utm_source=skills&utm_medium=referral&utm_campaign=douyin-keyword-index)
+[接口文档](https://onefeedapi.com/zh/apis/douyin/index/keywords/history/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-keyword-index)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-keyword-index)

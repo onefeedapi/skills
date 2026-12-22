@@ -25,4 +25,6 @@ description: "Check which Douyin creators are currently live with OneFeedAPI MCP
 
 三条结果中一条在播、一条未播、一条状态缺失，只能确认一条在播。
 
-[接口参数](https://onefeedapi.com/zh/apis/douyin/lives/search/) · [API reference](https://onefeedapi.com/apis/douyin/lives/search/)
+[接口参数](https://onefeedapi.com/zh/apis/douyin/lives/search/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-live-check) · [API reference](https://onefeedapi.com/apis/douyin/lives/search/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-live-check)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-live-check)

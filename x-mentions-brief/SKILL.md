@@ -18,3 +18,5 @@ After explicit approval, pass the approved max_price to call for one request onl
 在 describe 支持时使用 sort=latest。把转发、引用和原帖分开，合并相同链接。按投诉、提问、推荐和不明确分组。给出证据链接及需人工核实的风险，不推断全网情绪。
 
 说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。空结果或异常也可能计费。隐去联系方式、凭据和非必要个人信息。
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=x-mentions-brief)

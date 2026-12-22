@@ -25,4 +25,6 @@ description: "Assess completion of a sponsored Douyin video with OneFeedAPI MCP.
 
 完播率 32%，目标 35%，相差 3 个百分点，不能据此定位观众在哪一秒离开。
 
-[接口参数](https://onefeedapi.com/zh/apis/douyin/xingtu/videos/get/) · [API reference](https://onefeedapi.com/apis/douyin/xingtu/videos/get/)
+[接口参数](https://onefeedapi.com/zh/apis/douyin/xingtu/videos/get/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-completion-audit) · [API reference](https://onefeedapi.com/apis/douyin/xingtu/videos/get/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-completion-audit)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-completion-audit)

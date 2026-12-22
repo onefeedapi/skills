@@ -13,4 +13,6 @@ description: Turn a public WeChat Channels link into a timestamped transcript or
 
 按片段原有时间单位转换为 [分:秒]，每段保留一句原话和可核对的起止时间。只有全文时标记“无分段时间”，不要用字数推算时间戳。
 
-[接口文档](https://onefeedapi.com/zh/apis/wechat_channels/videos/transcript/get/?utm_source=skills&utm_medium=referral&utm_campaign=wechat-channels-transcript)
+[接口文档](https://onefeedapi.com/zh/apis/wechat_channels/videos/transcript/get/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-channels-transcript)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-channels-transcript)

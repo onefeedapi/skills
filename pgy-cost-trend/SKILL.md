@@ -13,4 +13,6 @@ description: Check whether creator collaboration costs changed across comparable
 
 报告包含时间范围、两个原始值、变化幅度和样本限制。一个有效点只能描述现状。不要把历史成本当成达人当前的合同报价。
 
-[接口文档](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/costs/history/?utm_source=skills&utm_medium=referral&utm_campaign=pgy-cost-trend)
+[接口文档](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/costs/history/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-cost-trend)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-cost-trend)

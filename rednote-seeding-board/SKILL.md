@@ -25,4 +25,6 @@ description: "Explore RedNote product seeding trends with OneFeedAPI MCP. Use fo
 
 “办公室手冲指南”可归为教程，标题中没有咖啡也可保留。上榜无法证明销量或投放回报。
 
-[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/notes/trending/) · [API reference](https://onefeedapi.com/apis/xiaohongshu/pgy/notes/trending/)
+[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/notes/trending/?utm_source=skills&utm_medium=skill&utm_campaign=rednote-seeding-board) · [API reference](https://onefeedapi.com/apis/xiaohongshu/pgy/notes/trending/?utm_source=skills&utm_medium=skill&utm_campaign=rednote-seeding-board)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=rednote-seeding-board)

@@ -15,3 +15,5 @@ description: 用 OneFeedAPI 对比品牌在小红书与抖音的公开提及、�
 ## 免费预演
 
 > 对比品牌 A 和品牌 B 在抖音、小红书的内容。先列出所需接口、请求数和费用上限，不执行付费请求。
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=competitor-monitor)

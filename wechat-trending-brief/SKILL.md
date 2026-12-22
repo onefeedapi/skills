@@ -25,4 +25,6 @@ description: "Analyze recent trending WeChat articles with OneFeedAPI MCP. Use f
 
 两篇十万加文章只能并列展示，不能用 100001 相加得出总阅读量。
 
-[接口参数](https://onefeedapi.com/zh/apis/wechat_mp/articles/trending/) · [API reference](https://onefeedapi.com/apis/wechat_mp/articles/trending/)
+[接口参数](https://onefeedapi.com/zh/apis/wechat_mp/articles/trending/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-trending-brief) · [API reference](https://onefeedapi.com/apis/wechat_mp/articles/trending/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-trending-brief)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-trending-brief)

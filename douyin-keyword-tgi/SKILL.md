@@ -25,4 +25,6 @@ description: "Interpret Douyin keyword audience affinity with OneFeedAPI MCP. Us
 
 甲组占比 40%、TGI 90，乙组占比 15%、TGI 140，甲组规模占比更高，乙组偏好指数更高。
 
-[接口参数](https://onefeedapi.com/zh/apis/douyin/index/keywords/audience/get/) · [API reference](https://onefeedapi.com/apis/douyin/index/keywords/audience/get/)
+[接口参数](https://onefeedapi.com/zh/apis/douyin/index/keywords/audience/get/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-keyword-tgi) · [API reference](https://onefeedapi.com/apis/douyin/index/keywords/audience/get/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-keyword-tgi)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-keyword-tgi)

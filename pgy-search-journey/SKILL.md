@@ -25,4 +25,6 @@ description: "Map RedNote searches before and after a product query with OneFeed
 
 前序出现露营装备，后序出现续航，可提出“露营灯能用多久”，不声称用户完成购买。
 
-[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/keywords/related/) · [API reference](https://onefeedapi.com/apis/xiaohongshu/pgy/keywords/related/)
+[接口参数](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-search-journey) · [API reference](https://onefeedapi.com/apis/xiaohongshu/pgy/keywords/related/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-search-journey)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-search-journey)

@@ -2,6 +2,8 @@
 
 [English](README.en.md) · [OneFeedAPI](README.md)
 
+[70 个分项安装命令 · All 70 install commands](INSTALL.md) · [编辑工作流 · Creator Desk](https://github.com/onefeedapi/creator-desk)
+
 ## 按需安装单个技能
 
 在项目目录选择下表中的一个技能名。安装不会发起数据查询。使用已有数据可离线分析，实时查询须另行确认费用。
@@ -12,37 +14,37 @@ npx skills add onefeedapi/skills --skill wechat-article-archive
 
 | 任务 | --skill | 接口 |
 |---|---|---|
-| [公众号文章批量导出 Markdown 和 CSV](wechat-article-archive/SKILL.md) | `wechat-article-archive` | [中文](https://onefeedapi.com/zh/apis/wechat_mp/articles/export/) |
-| [公众号文章阅读与分享表现](wechat-article-engagement/SKILL.md) | `wechat-article-engagement` | [中文](https://onefeedapi.com/zh/apis/wechat_mp/articles/metrics/) |
-| [视频号评论购买咨询分类](wechat-channels-buying-questions/SKILL.md) | `wechat-channels-buying-questions` | [中文](https://onefeedapi.com/zh/apis/wechat_channels/videos/comments/list/) |
-| [抖音账号作品清单与发布频率](douyin-posting-cadence/SKILL.md) | `douyin-posting-cadence` | [中文](https://onefeedapi.com/zh/apis/douyin/users/videos/list/) |
-| [抖音星图达人粉丝画像匹配](xingtu-audience-fit/SKILL.md) | `xingtu-audience-fit` | [中文](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/audience/get/) |
-| [小红书蒲公英涨粉趋势复盘](pgy-follower-growth/SKILL.md) | `pgy-follower-growth` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/followers/history/) |
-| [小红书蒲公英种草热门笔记选题](rednote-seeding-board/SKILL.md) | `rednote-seeding-board` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/notes/trending/) |
-| [抖音巨量算数关联词选题](douyin-related-keywords/SKILL.md) | `douyin-related-keywords` | [中文](https://onefeedapi.com/zh/apis/douyin/index/keywords/related/) |
-| [B站视频评论勘误清单](bilibili-comment-errata/SKILL.md) | `bilibili-comment-errata` | [中文](https://onefeedapi.com/zh/apis/bilibili/videos/comments/list/) |
-| [YouTube 评论字幕与语言需求](youtube-comment-localization/SKILL.md) | `youtube-comment-localization` | [中文](https://onefeedapi.com/zh/apis/youtube/videos/comments/list/) |
-| [微信指数热点异常日分析](wechat-index-spikes/SKILL.md) | `wechat-index-spikes` | [中文](https://onefeedapi.com/zh/apis/wechat/index/keywords/history/) |
-| [小红书蒲公英搜索趋势与笔记供给](pgy-demand-trend/SKILL.md) | `pgy-demand-trend` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/keywords/history/) |
-| [蒲公英前后序搜索词分析](pgy-search-journey/SKILL.md) | `pgy-search-journey` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/keywords/related/) |
-| [蒲公英相似达人候选清单](pgy-creator-alternatives/SKILL.md) | `pgy-creator-alternatives` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/related/) |
-| [小红书商品分规格差评分析](rednote-review-variants/SKILL.md) | `rednote-review-variants` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/shop/products/reviews/list/) |
-| [小红书图文笔记逐图文字提取](rednote-image-ocr/SKILL.md) | `rednote-image-ocr` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/notes/text/get/) |
-| [小红书主页置顶笔记复盘](rednote-pinned-audit/SKILL.md) | `rednote-pinned-audit` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/users/notes/list/) |
-| [星图达人合作报价对比](xingtu-rate-card/SKILL.md) | `xingtu-rate-card` | [中文](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/rates/get/) |
-| [抖音星图带货表现解读](xingtu-commerce-report/SKILL.md) | `xingtu-commerce-report` | [中文](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/conversion/get/) |
-| [抖音星图视频完播率复盘](xingtu-completion-audit/SKILL.md) | `xingtu-completion-audit` | [中文](https://onefeedapi.com/zh/apis/douyin/xingtu/videos/get/) |
-| [巨量算数关键词人群 TGI](douyin-keyword-tgi/SKILL.md) | `douyin-keyword-tgi` | [中文](https://onefeedapi.com/zh/apis/douyin/index/keywords/audience/get/) |
-| [抖音视频批量播放量核对](douyin-batch-metrics/SKILL.md) | `douyin-batch-metrics` | [中文](https://onefeedapi.com/zh/apis/douyin/videos/metrics/batch/) |
-| [抖音直播间开播状态核对](douyin-live-check/SKILL.md) | `douyin-live-check` | [中文](https://onefeedapi.com/zh/apis/douyin/lives/search/) |
-| [公众号近三日热门文章选题](wechat-trending-brief/SKILL.md) | `wechat-trending-brief` | [中文](https://onefeedapi.com/zh/apis/wechat_mp/articles/trending/) |
-| [公众号精选留言追问整理](wechat-editorial-questions/SKILL.md) | `wechat-editorial-questions` | [中文](https://onefeedapi.com/zh/apis/wechat_mp/articles/comments/list/) |
-| [视频号直播回放排期复盘](wechat-replay-schedule/SKILL.md) | `wechat-replay-schedule` | [中文](https://onefeedapi.com/zh/apis/wechat_channels/users/live_replays/list/) |
-| [视频号合集课程目录](wechat-series-index/SKILL.md) | `wechat-series-index` | [中文](https://onefeedapi.com/zh/apis/wechat_channels/collections/videos/list/) |
-| [视频号互动数据快照对账](wechat-channels-snapshot/SKILL.md) | `wechat-channels-snapshot` | [中文](https://onefeedapi.com/zh/apis/wechat_channels/videos/metrics/) |
-| [微博转发观点分析](weibo-repost-context/SKILL.md) | `weibo-repost-context` | [中文](https://onefeedapi.com/zh/apis/weibo/posts/reposts/list/) |
-| [B站热门视频收藏与投币对比](bilibili-save-signals/SKILL.md) | `bilibili-save-signals` | [中文](https://onefeedapi.com/zh/apis/bilibili/videos/trending/) |
-| [YouTube 社区帖子互动形式分析](youtube-community-poll/SKILL.md) | `youtube-community-poll` | [中文](https://onefeedapi.com/zh/apis/youtube/channels/posts/list/) |
+| [公众号文章批量导出 Markdown 和 CSV](wechat-article-archive/SKILL.md) | `wechat-article-archive` | [中文](https://onefeedapi.com/zh/apis/wechat_mp/articles/export/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=wechat-article-archive) |
+| [公众号文章阅读与分享表现](wechat-article-engagement/SKILL.md) | `wechat-article-engagement` | [中文](https://onefeedapi.com/zh/apis/wechat_mp/articles/metrics/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=wechat-article-engagement) |
+| [视频号评论购买咨询分类](wechat-channels-buying-questions/SKILL.md) | `wechat-channels-buying-questions` | [中文](https://onefeedapi.com/zh/apis/wechat_channels/videos/comments/list/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=wechat-channels-buying-questions) |
+| [抖音账号作品清单与发布频率](douyin-posting-cadence/SKILL.md) | `douyin-posting-cadence` | [中文](https://onefeedapi.com/zh/apis/douyin/users/videos/list/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=douyin-posting-cadence) |
+| [抖音星图达人粉丝画像匹配](xingtu-audience-fit/SKILL.md) | `xingtu-audience-fit` | [中文](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/audience/get/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=xingtu-audience-fit) |
+| [小红书蒲公英涨粉趋势复盘](pgy-follower-growth/SKILL.md) | `pgy-follower-growth` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/followers/history/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=pgy-follower-growth) |
+| [小红书蒲公英种草热门笔记选题](rednote-seeding-board/SKILL.md) | `rednote-seeding-board` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/notes/trending/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=rednote-seeding-board) |
+| [抖音巨量算数关联词选题](douyin-related-keywords/SKILL.md) | `douyin-related-keywords` | [中文](https://onefeedapi.com/zh/apis/douyin/index/keywords/related/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=douyin-related-keywords) |
+| [B站视频评论勘误清单](bilibili-comment-errata/SKILL.md) | `bilibili-comment-errata` | [中文](https://onefeedapi.com/zh/apis/bilibili/videos/comments/list/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=bilibili-comment-errata) |
+| [YouTube 评论字幕与语言需求](youtube-comment-localization/SKILL.md) | `youtube-comment-localization` | [中文](https://onefeedapi.com/zh/apis/youtube/videos/comments/list/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=youtube-comment-localization) |
+| [微信指数热点异常日分析](wechat-index-spikes/SKILL.md) | `wechat-index-spikes` | [中文](https://onefeedapi.com/zh/apis/wechat/index/keywords/history/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=wechat-index-spikes) |
+| [小红书蒲公英搜索趋势与笔记供给](pgy-demand-trend/SKILL.md) | `pgy-demand-trend` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/keywords/history/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=pgy-demand-trend) |
+| [蒲公英前后序搜索词分析](pgy-search-journey/SKILL.md) | `pgy-search-journey` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/keywords/related/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=pgy-search-journey) |
+| [蒲公英相似达人候选清单](pgy-creator-alternatives/SKILL.md) | `pgy-creator-alternatives` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/related/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=pgy-creator-alternatives) |
+| [小红书商品分规格差评分析](rednote-review-variants/SKILL.md) | `rednote-review-variants` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/shop/products/reviews/list/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=rednote-review-variants) |
+| [小红书图文笔记逐图文字提取](rednote-image-ocr/SKILL.md) | `rednote-image-ocr` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/notes/text/get/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=rednote-image-ocr) |
+| [小红书主页置顶笔记复盘](rednote-pinned-audit/SKILL.md) | `rednote-pinned-audit` | [中文](https://onefeedapi.com/zh/apis/xiaohongshu/users/notes/list/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=rednote-pinned-audit) |
+| [星图达人合作报价对比](xingtu-rate-card/SKILL.md) | `xingtu-rate-card` | [中文](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/rates/get/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=xingtu-rate-card) |
+| [抖音星图带货表现解读](xingtu-commerce-report/SKILL.md) | `xingtu-commerce-report` | [中文](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/conversion/get/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=xingtu-commerce-report) |
+| [抖音星图视频完播率复盘](xingtu-completion-audit/SKILL.md) | `xingtu-completion-audit` | [中文](https://onefeedapi.com/zh/apis/douyin/xingtu/videos/get/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=xingtu-completion-audit) |
+| [巨量算数关键词人群 TGI](douyin-keyword-tgi/SKILL.md) | `douyin-keyword-tgi` | [中文](https://onefeedapi.com/zh/apis/douyin/index/keywords/audience/get/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=douyin-keyword-tgi) |
+| [抖音视频批量播放量核对](douyin-batch-metrics/SKILL.md) | `douyin-batch-metrics` | [中文](https://onefeedapi.com/zh/apis/douyin/videos/metrics/batch/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=douyin-batch-metrics) |
+| [抖音直播间开播状态核对](douyin-live-check/SKILL.md) | `douyin-live-check` | [中文](https://onefeedapi.com/zh/apis/douyin/lives/search/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=douyin-live-check) |
+| [公众号近三日热门文章选题](wechat-trending-brief/SKILL.md) | `wechat-trending-brief` | [中文](https://onefeedapi.com/zh/apis/wechat_mp/articles/trending/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=wechat-trending-brief) |
+| [公众号精选留言追问整理](wechat-editorial-questions/SKILL.md) | `wechat-editorial-questions` | [中文](https://onefeedapi.com/zh/apis/wechat_mp/articles/comments/list/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=wechat-editorial-questions) |
+| [视频号直播回放排期复盘](wechat-replay-schedule/SKILL.md) | `wechat-replay-schedule` | [中文](https://onefeedapi.com/zh/apis/wechat_channels/users/live_replays/list/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=wechat-replay-schedule) |
+| [视频号合集课程目录](wechat-series-index/SKILL.md) | `wechat-series-index` | [中文](https://onefeedapi.com/zh/apis/wechat_channels/collections/videos/list/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=wechat-series-index) |
+| [视频号互动数据快照对账](wechat-channels-snapshot/SKILL.md) | `wechat-channels-snapshot` | [中文](https://onefeedapi.com/zh/apis/wechat_channels/videos/metrics/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=wechat-channels-snapshot) |
+| [微博转发观点分析](weibo-repost-context/SKILL.md) | `weibo-repost-context` | [中文](https://onefeedapi.com/zh/apis/weibo/posts/reposts/list/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=weibo-repost-context) |
+| [B站热门视频收藏与投币对比](bilibili-save-signals/SKILL.md) | `bilibili-save-signals` | [中文](https://onefeedapi.com/zh/apis/bilibili/videos/trending/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=bilibili-save-signals) |
+| [YouTube 社区帖子互动形式分析](youtube-community-poll/SKILL.md) | `youtube-community-poll` | [中文](https://onefeedapi.com/zh/apis/youtube/channels/posts/list/?utm_source=github&utm_medium=readme&utm_campaign=skills&utm_content=youtube-community-poll) |
 
 其他常用技能
 

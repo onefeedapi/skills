@@ -18,3 +18,5 @@ After explicit approval, pass the approved max_price to call for one request onl
 按笔记编号去重，按标题和摘要归纳痛点、场景及产品。每个主题列出样本数、代表笔记链接或编号和一个可以验证的选题假设。不要把搜索排序当热度排名。
 
 说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。空结果或异常也可能计费。隐去联系方式、凭据和非必要个人信息。
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=rednote-note-research)

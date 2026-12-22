@@ -25,4 +25,6 @@ description: "Measure WeChat article engagement with OneFeedAPI MCP. Use for 公
 
 阅读 2000 次、分享 14 次，对应每千次阅读 7 次分享。若只显示阅读下限则不给精确比值。
 
-[接口参数](https://onefeedapi.com/zh/apis/wechat_mp/articles/metrics/) · [API reference](https://onefeedapi.com/apis/wechat_mp/articles/metrics/)
+[接口参数](https://onefeedapi.com/zh/apis/wechat_mp/articles/metrics/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-article-engagement) · [API reference](https://onefeedapi.com/apis/wechat_mp/articles/metrics/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-article-engagement)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-article-engagement)

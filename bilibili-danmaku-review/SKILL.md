@@ -13,4 +13,6 @@ description: Review a Bilibili video’s public danmaku for recurring questions 
 
 给剪辑师列出最多三处值得补字幕的位置，每处附一条脱敏短摘录和修改建议。如果只有少量弹幕，注明这一页无法代表全部观众。
 
-[接口文档](https://onefeedapi.com/zh/apis/bilibili/videos/danmaku/list/?utm_source=skills&utm_medium=referral&utm_campaign=bilibili-danmaku-review)
+[接口文档](https://onefeedapi.com/zh/apis/bilibili/videos/danmaku/list/?utm_source=skills&utm_medium=skill&utm_campaign=bilibili-danmaku-review)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=bilibili-danmaku-review)

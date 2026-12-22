@@ -25,4 +25,6 @@ description: "Compare saves and coins across trending Bilibili videos with OneFe
 
 播放 5000、收藏 150、投币 50，对应每千次播放 30 次收藏和 10 次投币。
 
-[接口参数](https://onefeedapi.com/zh/apis/bilibili/videos/trending/) · [API reference](https://onefeedapi.com/apis/bilibili/videos/trending/)
+[接口参数](https://onefeedapi.com/zh/apis/bilibili/videos/trending/?utm_source=skills&utm_medium=skill&utm_campaign=bilibili-save-signals) · [API reference](https://onefeedapi.com/apis/bilibili/videos/trending/?utm_source=skills&utm_medium=skill&utm_campaign=bilibili-save-signals)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=bilibili-save-signals)

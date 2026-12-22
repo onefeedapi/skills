@@ -25,4 +25,6 @@ description: "Review a WeChat Channels replay schedule with OneFeedAPI MCP. Use 
 
 两场在北京时间 20 点开始，一场缺时间，报告有效样本 2/3，不能承诺下次开播时间。
 
-[接口参数](https://onefeedapi.com/zh/apis/wechat_channels/users/live_replays/list/) · [API reference](https://onefeedapi.com/apis/wechat_channels/users/live_replays/list/)
+[接口参数](https://onefeedapi.com/zh/apis/wechat_channels/users/live_replays/list/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-replay-schedule) · [API reference](https://onefeedapi.com/apis/wechat_channels/users/live_replays/list/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-replay-schedule)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-replay-schedule)

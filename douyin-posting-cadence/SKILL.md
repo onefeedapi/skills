@@ -25,4 +25,6 @@ description: "Audit a Douyin account’s posting cadence with OneFeedAPI MCP. Us
 
 北京时间 1、3、9 日各发一条，间隔为 2 和 6 天，中位数 4 天。不能推断全月发了三条。
 
-[接口参数](https://onefeedapi.com/zh/apis/douyin/users/videos/list/) · [API reference](https://onefeedapi.com/apis/douyin/users/videos/list/)
+[接口参数](https://onefeedapi.com/zh/apis/douyin/users/videos/list/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-posting-cadence) · [API reference](https://onefeedapi.com/apis/douyin/users/videos/list/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-posting-cadence)
+
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=douyin-posting-cadence)
