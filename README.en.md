@@ -89,3 +89,16 @@ Catalog excerpt for identifying the operation. Read the current quote before run
 Use only public data you are authorized to process. Sample records are fictional. Live calls may incur charges. Review the price and set a budget before requesting another page.
 
 [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=skills&utm_content=guide_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=skills&utm_content=guide_en)
+
+## 10 focused investigations
+
+- [Trace coverage of an event in WeChat articles](wechat-coverage-ledger/SKILL.md) · `npx skills add onefeedapi/skills --skill wechat-coverage-ledger`
+- [Check a quotation against a public WeChat article](wechat-claim-check/SKILL.md) · `npx skills add onefeedapi/skills --skill wechat-claim-check`
+- [Extract reader corrections from featured WeChat comments](wechat-reader-corrections/SKILL.md) · `npx skills add onefeedapi/skills --skill wechat-reader-corrections`
+- [Find unanswered follow-ups in WeChat Channels threads](channels-answer-gaps/SKILL.md) · `npx skills add onefeedapi/skills --skill channels-answer-gaps`
+- [Reconstruct a Douyin support thread without counting duplicate replies](douyin-support-thread/SKILL.md) · `npx skills add onefeedapi/skills --skill douyin-support-thread`
+- [Turn Bilibili replies into a version compatibility checklist](bilibili-version-notes/SKILL.md) · `npx skills add onefeedapi/skills --skill bilibili-version-notes`
+- [Check a Douyin creator archive for skipped episode numbers](douyin-series-gaps/SKILL.md) · `npx skills add onefeedapi/skills --skill douyin-series-gaps`
+- [Compare a Douyin Xingtu brief with recent creator vocabulary](xingtu-brief-vocabulary/SKILL.md) · `npx skills add onefeedapi/skills --skill xingtu-brief-vocabulary`
+- [Estimate typical performance of comparable Pugongying note cases](pgy-case-median/SKILL.md) · `npx skills add onefeedapi/skills --skill pgy-case-median`
+- [Compare RedNote and Douyin autocomplete intent for the same seed](rednote-douyin-intent/SKILL.md) · `npx skills add onefeedapi/skills --skill rednote-douyin-intent`

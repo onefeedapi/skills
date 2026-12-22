@@ -168,3 +168,16 @@ Contact: support@onefeedapi.com
 不知道该写什么时用 rednote-note-research 找主题。有具体抖音视频时用 douyin-comment-faq 整理用户提问。
 
 Start with a topic for RedNote research or a video ID for a Douyin FAQ.
+
+## 10 个专题工作流 · Research workflows
+
+- [微信公众号报道溯源](wechat-coverage-ledger/SKILL.md) · `npx skills add onefeedapi/skills --skill wechat-coverage-ledger`
+- [微信公众号原文核查](wechat-claim-check/SKILL.md) · `npx skills add onefeedapi/skills --skill wechat-claim-check`
+- [公众号精选留言勘误](wechat-reader-corrections/SKILL.md) · `npx skills add onefeedapi/skills --skill wechat-reader-corrections`
+- [视频号评论答疑缺口](channels-answer-gaps/SKILL.md) · `npx skills add onefeedapi/skills --skill channels-answer-gaps`
+- [抖音售后对话复盘](douyin-support-thread/SKILL.md) · `npx skills add onefeedapi/skills --skill douyin-support-thread`
+- [B站教程版本兼容表](bilibili-version-notes/SKILL.md) · `npx skills add onefeedapi/skills --skill bilibili-version-notes`
+- [抖音连载缺集检查](douyin-series-gaps/SKILL.md) · `npx skills add onefeedapi/skills --skill douyin-series-gaps`
+- [星图达人关键词与商单匹配](xingtu-brief-vocabulary/SKILL.md) · `npx skills add onefeedapi/skills --skill xingtu-brief-vocabulary`
+- [蒲公英达人案例中位数](pgy-case-median/SKILL.md) · `npx skills add onefeedapi/skills --skill pgy-case-median`
+- [小红书与抖音搜索联想对照](rednote-douyin-intent/SKILL.md) · `npx skills add onefeedapi/skills --skill rednote-douyin-intent`

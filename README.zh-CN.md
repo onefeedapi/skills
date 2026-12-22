@@ -89,3 +89,16 @@ npx skills add onefeedapi/skills --skill wechat-article-archive
 仅使用已授权的公开数据。样例中的记录是虚构的。实时请求可能计费，翻页前请查看单次费用并设置预算。
 
 [免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=skills&utm_content=guide_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=skills&utm_content=guide_zh)
+
+## 10 个专题工作流 · Research workflows
+
+- [微信公众号报道溯源](wechat-coverage-ledger/SKILL.md) · `npx skills add onefeedapi/skills --skill wechat-coverage-ledger`
+- [微信公众号原文核查](wechat-claim-check/SKILL.md) · `npx skills add onefeedapi/skills --skill wechat-claim-check`
+- [公众号精选留言勘误](wechat-reader-corrections/SKILL.md) · `npx skills add onefeedapi/skills --skill wechat-reader-corrections`
+- [视频号评论答疑缺口](channels-answer-gaps/SKILL.md) · `npx skills add onefeedapi/skills --skill channels-answer-gaps`
+- [抖音售后对话复盘](douyin-support-thread/SKILL.md) · `npx skills add onefeedapi/skills --skill douyin-support-thread`
+- [B站教程版本兼容表](bilibili-version-notes/SKILL.md) · `npx skills add onefeedapi/skills --skill bilibili-version-notes`
+- [抖音连载缺集检查](douyin-series-gaps/SKILL.md) · `npx skills add onefeedapi/skills --skill douyin-series-gaps`
+- [星图达人关键词与商单匹配](xingtu-brief-vocabulary/SKILL.md) · `npx skills add onefeedapi/skills --skill xingtu-brief-vocabulary`
+- [蒲公英达人案例中位数](pgy-case-median/SKILL.md) · `npx skills add onefeedapi/skills --skill pgy-case-median`
+- [小红书与抖音搜索联想对照](rednote-douyin-intent/SKILL.md) · `npx skills add onefeedapi/skills --skill rednote-douyin-intent`
