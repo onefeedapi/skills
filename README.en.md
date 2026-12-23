@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
-[70 个分项安装命令 · All 70 install commands](INSTALL.md) · [编辑工作流 · Creator Desk](https://github.com/onefeedapi/creator-desk)
+[四个离线练习 · Four offline examples](START.md) · [70 个分项安装命令 · All 70 install commands](INSTALL.md) · [编辑工作流 · Creator Desk](https://github.com/onefeedapi/creator-desk)
 
 ## Install a single workflow
 
