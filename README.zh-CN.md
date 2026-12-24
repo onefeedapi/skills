@@ -1,5 +1,7 @@
 # Claude Code 社媒研究技能与小红书评论分析
 
+[查看目录](https://skills.sh/onefeedapi/skills) · 不知道该装哪个？在项目目录运行 `npx skills add onefeedapi/skills --list` 查看完整清单。先阅读目标技能，只安装需要的一项。
+
 [视频号逐字稿剪辑单 · Check cut points offline](channels-cut-sheet/SKILL.md) · `npx skills add onefeedapi/skills --skill channels-cut-sheet`
 
 [English](README.en.md) · [OneFeedAPI](README.md)

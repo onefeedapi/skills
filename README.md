@@ -1,5 +1,9 @@
 # Claude Code 社媒研究技能与小红书评论分析 · Social research skills for Claude Code and RedNote comment analysis
 
+不知道该装哪个？在项目目录运行 `npx skills add onefeedapi/skills --list` 查看完整清单。先阅读目标技能，只安装需要的一项。
+
+Run `npx skills add onefeedapi/skills --list` in your project to browse without installing. Review the instructions before choosing one skill. [Skills.sh](https://skills.sh/onefeedapi/skills)
+
 [视频号逐字稿剪辑单 · Check cut points offline](channels-cut-sheet/SKILL.md) · `npx skills add onefeedapi/skills --skill channels-cut-sheet`
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)

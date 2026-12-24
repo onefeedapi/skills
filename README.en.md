@@ -1,5 +1,7 @@
 # Social research skills for Claude Code and RedNote comment analysis
 
+[Skills directory](https://skills.sh/onefeedapi/skills) · Run `npx skills add onefeedapi/skills --list` in your project to browse without installing. Review the instructions before choosing one skill.
+
 [视频号逐字稿剪辑单 · Check cut points offline](channels-cut-sheet/SKILL.md) · `npx skills add onefeedapi/skills --skill channels-cut-sheet`
 
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
