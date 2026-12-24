@@ -17,6 +17,6 @@ After explicit approval, pass the approved max_price to call for one request onl
 
 按频道 ID 合并结果。区分教程、品牌官方候选和媒体频道。列出支持分类的标题或简介片段。仅有相似名称时标记待核实，不认定官方身份。
 
-说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。空结果或异常也可能计费。隐去联系方式、凭据和非必要个人信息。
+说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。失败请求不扣费，成功返回空列表可能计费。隐去联系方式、凭据和非必要个人信息。
 
 [按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=youtube-channel-discovery)

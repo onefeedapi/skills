@@ -159,7 +159,7 @@ The preview should propose at most four first-page queries for two brands on two
 
 中文示例：请帮我找做新能源汽车测评的达人。先列出查询方式和单页费用，等我确认后再查询。
 
-Each workflow requires a budget check. Discovery is free. Live data queries may incur fees even for empty responses or some errors.
+Each workflow requires a budget check. Discovery is free. Live data queries may incur fees for successful empty responses. Failed requests are free.
 
 [Docs](https://onefeedapi.com/docs/?utm_source=github&utm_medium=referral&utm_campaign=skills) · [中文文档](https://onefeedapi.com/zh/docs/?utm_source=github&utm_medium=referral&utm_campaign=skills) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=skills)
 

@@ -17,6 +17,6 @@ After explicit approval, pass the approved max_price to call for one request onl
 
 区分问题、回答和文章，不把同一问题下的多条回答计为多种需求。按用户选购阶段排列问题，给每个阶段推荐一个可验证的选题。
 
-说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。空结果或异常也可能计费。隐去联系方式、凭据和非必要个人信息。
+说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。失败请求不扣费，成功返回空列表可能计费。隐去联系方式、凭据和非必要个人信息。
 
 [按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=zhihu-question-discovery)

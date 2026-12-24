@@ -17,6 +17,6 @@ After explicit approval, pass the approved max_price to call for one request onl
 
 从标题识别提问、反差、教程与其他写法。统计各类作品数，列出代表编号并改写两条原创标题。不要把标题当作视频前三秒台词。
 
-说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。空结果或异常也可能计费。隐去联系方式、凭据和非必要个人信息。
+说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。失败请求不扣费，成功返回空列表可能计费。隐去联系方式、凭据和非必要个人信息。
 
 [按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=kuaishou-video-hooks)

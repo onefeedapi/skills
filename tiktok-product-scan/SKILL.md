@@ -17,6 +17,6 @@ After explicit approval, pass the approved max_price to call for one request onl
 
 按商品编号去重，同币种同规格分组。分别报告可比较样本量、中位标价、最低和最高价。缺货、区间价和未知币种单列，不推算实际销量。
 
-说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。空结果或异常也可能计费。隐去联系方式、凭据和非必要个人信息。
+说明查询条件、有效样本和局限。区分空结果、字段缺失和请求失败。列出回执中的实际费用，缺失时标记未知。失败请求不扣费，成功返回空列表可能计费。隐去联系方式、凭据和非必要个人信息。
 
 [按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=tiktok-product-scan)
