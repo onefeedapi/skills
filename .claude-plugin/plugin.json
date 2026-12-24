@@ -2,6 +2,7 @@
   "name": "onefeedapi",
   "version": "1.7.0",
   "description": "Plan and run 71 budget-limited social research workflows with OneFeedAPI MCP.",
+  "license": "MIT",
   "author": {
     "name": "OneFeedAPI"
   },

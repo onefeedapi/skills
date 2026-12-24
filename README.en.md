@@ -144,3 +144,5 @@ Use only public data you are authorized to process. Sample records are fictional
 - [Compare a Douyin Xingtu brief with recent creator vocabulary](xingtu-brief-vocabulary/SKILL.md) · `npx skills add onefeedapi/skills --skill xingtu-brief-vocabulary`
 - [Estimate typical performance of comparable Pugongying note cases](pgy-case-median/SKILL.md) · `npx skills add onefeedapi/skills --skill pgy-case-median`
 - [Compare RedNote and Douyin autocomplete intent for the same seed](rednote-douyin-intent/SKILL.md) · `npx skills add onefeedapi/skills --skill rednote-douyin-intent`
+
+The skills and documentation in this repository use the [MIT License](LICENSE). API access and returned data have separate terms.

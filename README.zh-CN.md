@@ -144,3 +144,5 @@ npx skills add onefeedapi/skills --skill wechat-article-archive
 - [星图达人关键词与商单匹配](xingtu-brief-vocabulary/SKILL.md) · `npx skills add onefeedapi/skills --skill xingtu-brief-vocabulary`
 - [蒲公英达人案例中位数](pgy-case-median/SKILL.md) · `npx skills add onefeedapi/skills --skill pgy-case-median`
 - [小红书与抖音搜索联想对照](rednote-douyin-intent/SKILL.md) · `npx skills add onefeedapi/skills --skill rednote-douyin-intent`
+
+本仓库的技能及配套文档采用 [MIT 许可证](LICENSE)。API 服务和返回数据另有使用条件。

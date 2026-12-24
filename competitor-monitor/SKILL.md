@@ -24,4 +24,4 @@ Run the [Python 3 example](https://github.com/onefeedapi/skills/blob/main/compet
 
 [按需获取 API Key · Optional API key](https://onefeedapi.com/console/)
 
-[MIT license](https://github.com/onefeedapi/skills/blob/main/competitor-monitor/LICENSE) applies only to this skill directory. API access and returned data are separate.
+[MIT license](https://github.com/onefeedapi/skills/blob/main/LICENSE) covers the skills in this repository. API access and returned data are separate.
