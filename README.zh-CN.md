@@ -8,6 +8,42 @@
 
 [四个离线练习 · Four offline examples](START.md) · [71 个分项安装命令 · All 71 install commands](INSTALL.md) · [编辑工作流 · Creator Desk](https://github.com/onefeedapi/creator-desk)
 
+## 用一条样例试装技能
+
+在项目目录运行对应命令，然后把引文发给助手。仅用样例，不联网，不需要 API Key。
+
+### [视频号转文字](https://github.com/onefeedapi/skills/blob/main/wechat-channels-transcript/SKILL.md)
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-channels-transcript
+```
+
+> 离线处理，不发起请求。只用以下片段，单位为毫秒。1250 到 3850「先关火」，4200 到 6400「再加水」。生成带起止时间的逐字稿，保留两句之间的停顿。
+
+两句间隔 350 毫秒，不能合并时间轴。
+
+### [抖音星图达人报价](https://github.com/onefeedapi/skills/blob/main/xingtu-rate-card/SKILL.md)
+
+```sh
+npx skills add onefeedapi/skills --skill xingtu-rate-card
+```
+
+> 离线处理，不发起请求。预算 5000 元。甲报价 4500 元，另收授权费 800 元。乙按销售额收取 12%，成交额未知。哪份报价能确认在预算内？
+
+甲合计 5300 元，超支 300 元。乙缺少成交额，无法确认。
+
+### [小红书蒲公英达人案例](https://github.com/onefeedapi/skills/blob/main/pgy-case-median/SKILL.md)
+
+```sh
+npx skills add onefeedapi/skills --skill pgy-case-median
+```
+
+> 离线处理，不发起请求。同类笔记的编号和阅读量为 A 0、B 100、B 100、C 140、D 9600、E 缺失。去重后分别计算均值和中位数，说明缺失值如何处理。
+
+保留零值，排除缺失，4 条有效样本的均值为 2460，中位数为 120。
+
+[71 个研究技能](https://github.com/onefeedapi/skills/blob/main/INSTALL.md) · [5 个离线编辑技能](https://github.com/onefeedapi/creator-desk)
+
 ## 按需安装单个技能
 
 在项目目录选择下表中的一个技能名。安装不会发起数据查询。使用已有数据可离线分析，实时查询须另行确认费用。

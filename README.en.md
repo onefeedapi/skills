@@ -8,6 +8,42 @@
 
 [四个离线练习 · Four offline examples](START.md) · [71 个分项安装命令 · All 71 install commands](INSTALL.md) · [编辑工作流 · Creator Desk](https://github.com/onefeedapi/creator-desk)
 
+## Try one skill with saved data
+
+Run one command in your project, then give your assistant the quoted prompt. These examples require no API key.
+
+### [WeChat Channels transcripts](https://github.com/onefeedapi/skills/blob/main/wechat-channels-transcript/SKILL.md)
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-channels-transcript
+```
+
+> Work offline without API calls. Use saved cues in milliseconds. “Heat off” runs from 1250 to 3850 and “Add water” from 4200 to 6400. Keep both boundaries and the gap.
+
+The gap is 350 ms. Keep the two time spans separate.
+
+### [Douyin Xingtu creator quotes](https://github.com/onefeedapi/skills/blob/main/xingtu-rate-card/SKILL.md)
+
+```sh
+npx skills add onefeedapi/skills --skill xingtu-rate-card
+```
+
+> Work offline without API calls. My budget is CNY 5,000. Creator A asks for 4,500 plus 800 for usage rights. B asks for 12% of unknown sales. Which deal is definitely within budget?
+
+A exceeds the budget by CNY 300. B needs a sales figure.
+
+### [RedNote Pugongying case review](https://github.com/onefeedapi/skills/blob/main/pgy-case-median/SKILL.md)
+
+```sh
+npx skills add onefeedapi/skills --skill pgy-case-median
+```
+
+> Work offline without API calls. Note views are A 0, B 100, B 100, C 140, D 9600 and E missing. Deduplicate by ID and report mean and median with your missing-value rule.
+
+Keep zero, omit missing E and count B once. Four notes give a mean of 2,460 and a median of 120.
+
+[71 research skills](https://github.com/onefeedapi/skills/blob/main/INSTALL.md) · [5 offline editing skills](https://github.com/onefeedapi/creator-desk)
+
 ## Install a single workflow
 
 Choose one skill name below and run the command in your project. Installation does not query social platforms. Use saved data offline or approve a separate budget for a live query.

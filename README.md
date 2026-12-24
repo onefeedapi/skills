@@ -10,6 +10,48 @@ Run `npx skills add onefeedapi/skills --list` in your project to browse without 
 
 [四个离线练习 · Four offline examples](START.md) · [71 个分项安装命令 · All 71 install commands](INSTALL.md) · [编辑工作流 · Creator Desk](https://github.com/onefeedapi/creator-desk)
 
+## 用一条样例试装技能 · Try one skill with saved data
+
+在项目目录运行对应命令，然后把引文发给助手。仅用样例，不联网，不需要 API Key。 · Run one command in your project, then give your assistant the quoted prompt. These examples require no API key.
+
+### [视频号转文字 · WeChat Channels transcripts](https://github.com/onefeedapi/skills/blob/main/wechat-channels-transcript/SKILL.md)
+
+```sh
+npx skills add onefeedapi/skills --skill wechat-channels-transcript
+```
+
+> 离线处理，不发起请求。只用以下片段，单位为毫秒。1250 到 3850「先关火」，4200 到 6400「再加水」。生成带起止时间的逐字稿，保留两句之间的停顿。
+
+> Work offline without API calls. Use saved cues in milliseconds. “Heat off” runs from 1250 to 3850 and “Add water” from 4200 to 6400. Keep both boundaries and the gap.
+
+两句间隔 350 毫秒，不能合并时间轴。 · The gap is 350 ms. Keep the two time spans separate.
+
+### [抖音星图达人报价 · Douyin Xingtu creator quotes](https://github.com/onefeedapi/skills/blob/main/xingtu-rate-card/SKILL.md)
+
+```sh
+npx skills add onefeedapi/skills --skill xingtu-rate-card
+```
+
+> 离线处理，不发起请求。预算 5000 元。甲报价 4500 元，另收授权费 800 元。乙按销售额收取 12%，成交额未知。哪份报价能确认在预算内？
+
+> Work offline without API calls. My budget is CNY 5,000. Creator A asks for 4,500 plus 800 for usage rights. B asks for 12% of unknown sales. Which deal is definitely within budget?
+
+甲合计 5300 元，超支 300 元。乙缺少成交额，无法确认。 · A exceeds the budget by CNY 300. B needs a sales figure.
+
+### [小红书蒲公英达人案例 · RedNote Pugongying case review](https://github.com/onefeedapi/skills/blob/main/pgy-case-median/SKILL.md)
+
+```sh
+npx skills add onefeedapi/skills --skill pgy-case-median
+```
+
+> 离线处理，不发起请求。同类笔记的编号和阅读量为 A 0、B 100、B 100、C 140、D 9600、E 缺失。去重后分别计算均值和中位数，说明缺失值如何处理。
+
+> Work offline without API calls. Note views are A 0, B 100, B 100, C 140, D 9600 and E missing. Deduplicate by ID and report mean and median with your missing-value rule.
+
+保留零值，排除缺失，4 条有效样本的均值为 2460，中位数为 120。 · Keep zero, omit missing E and count B once. Four notes give a mean of 2,460 and a median of 120.
+
+[71 个研究技能 · 71 research skills](https://github.com/onefeedapi/skills/blob/main/INSTALL.md) · [5 个离线编辑技能 · 5 offline editing skills](https://github.com/onefeedapi/creator-desk)
+
 ## 按需安装 · Install one skill
 
 在项目目录选择下表中的一个技能名。安装不会发起数据查询。使用已有数据可离线分析，实时查询须另行确认费用。
