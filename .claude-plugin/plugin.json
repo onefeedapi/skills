@@ -1,7 +1,7 @@
 {
   "name": "onefeedapi",
-  "version": "1.6.0",
-  "description": "Plan and run 70 budget-limited social research workflows with OneFeedAPI MCP.",
+  "version": "1.7.0",
+  "description": "Plan and run 71 budget-limited social research workflows with OneFeedAPI MCP.",
   "author": {
     "name": "OneFeedAPI"
   },
@@ -13,6 +13,7 @@
     "./bilibili-tutorial-map",
     "./bilibili-version-notes",
     "./channels-answer-gaps",
+    "./channels-cut-sheet",
     "./comment-themes",
     "./competitor-monitor",
     "./creator-shortlist",

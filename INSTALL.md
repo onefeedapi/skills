@@ -1,4 +1,4 @@
-# 70 个技能安装命令 · Install by task
+# 71 个技能安装命令 · Install by task
 
 在项目目录只运行所需的一条命令。首次使用先要求仅检查已有样本，禁止联网查询。
 Pick one command in your project. Start with saved samples and request a plan without data calls.
@@ -424,3 +424,7 @@ Pick one command in your project. Start with saved samples and request a plan wi
 `npx skills add onefeedapi/skills --skill zhihu-question-discovery`
 
 [参数](https://onefeedapi.com/zh/mcp/?utm_source=github&utm_medium=install&utm_campaign=skills&utm_content=zhihu-question-discovery) · [Reference](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=install&utm_campaign=skills&utm_content=zhihu-question-discovery)
+
+## [视频号逐字稿剪辑单 · Check overlapping clips offline](channels-cut-sheet/SKILL.md)
+
+`npx skills add onefeedapi/skills --skill channels-cut-sheet`

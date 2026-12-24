@@ -1,8 +1,10 @@
 # Claude Code 社媒研究技能与小红书评论分析
 
+[视频号逐字稿剪辑单 · Check cut points offline](channels-cut-sheet/SKILL.md) · `npx skills add onefeedapi/skills --skill channels-cut-sheet`
+
 [English](README.en.md) · [OneFeedAPI](README.md)
 
-[四个离线练习 · Four offline examples](START.md) · [70 个分项安装命令 · All 70 install commands](INSTALL.md) · [编辑工作流 · Creator Desk](https://github.com/onefeedapi/creator-desk)
+[四个离线练习 · Four offline examples](START.md) · [71 个分项安装命令 · All 71 install commands](INSTALL.md) · [编辑工作流 · Creator Desk](https://github.com/onefeedapi/creator-desk)
 
 ## 按需安装单个技能
 
@@ -90,7 +92,7 @@ npx skills add onefeedapi/skills --skill wechat-article-archive
 
 仅使用已授权的公开数据。样例中的记录是虚构的。实时请求可能计费，翻页前请查看单次费用并设置预算。
 
-[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=skills&utm_content=guide_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=skills&utm_content=guide_zh)
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=skills&utm_content=guide_zh&capability=wechat.posts.search) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=skills&utm_content=guide_zh)
 
 ## 10 个专题工作流 · Research workflows
 
