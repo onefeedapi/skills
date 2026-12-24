@@ -1,6 +1,6 @@
 ---
 name: xingtu-rate-card
-description: "Compare Douyin Xingtu collaboration rate cards with OneFeedAPI MCP. Use for 星图达人合作报价对比 when a user asks something like 预算能覆盖哪种达人合作形式？"
+description: "抖音星图达人合作报价与预算筛选。Compare Douyin Xingtu rate cards by deliverable and budget."
 ---
 
 # 星图达人合作报价对比
@@ -25,6 +25,16 @@ description: "Compare Douyin Xingtu collaboration rate cards with OneFeedAPI MCP
 
 预算 5000，固定报价 4500 剩余 500，按成交分成的方案无法直接比较。
 
-[接口参数](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/rates/get/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-rate-card) · [API reference](https://onefeedapi.com/apis/douyin/xingtu/creators/rates/get/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-rate-card)
+[接口参数](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/rates/get/) · [API reference](https://onefeedapi.com/apis/douyin/xingtu/creators/rates/get/)
 
-[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=xingtu-rate-card)
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/)
+
+## 仅用样例核对 · Offline check
+
+只使用以下示例，不发请求。 Use these sample inputs locally without network access.
+
+预算 5000 元，图文报价 3200 元，视频 5400 元。若需求限定视频，差额是 400 元，不能用图文低价判定符合预算。
+
+For a video brief with a CNY 5,000 cap, a 5,400 video quote is 400 over budget even when the same creator offers a 3,200 photo post.
+
+[操作指南](https://onefeedapi.com/zh/answers/douyin-xingtu-api/) · [Guide](https://onefeedapi.com/answers/douyin-xingtu-api/)

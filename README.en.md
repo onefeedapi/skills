@@ -1,5 +1,16 @@
 # Social research skills for Claude Code and RedNote comment analysis
 
+## Try a workflow with sample data
+
+Open a skill and try the offline check before connecting an account.
+
+- [WeChat article archive](wechat-article-archive/SKILL.md) — `npx skills add onefeedapi/skills --skill wechat-article-archive`
+- [WeChat Channels transcript](wechat-channels-transcript/SKILL.md) — `npx skills add onefeedapi/skills --skill wechat-channels-transcript`
+- [RedNote note search](rednote-note-research/SKILL.md) — `npx skills add onefeedapi/skills --skill rednote-note-research`
+- [Xingtu rate cards](xingtu-rate-card/SKILL.md) — `npx skills add onefeedapi/skills --skill xingtu-rate-card`
+- [Pugongying cost trend](pgy-cost-trend/SKILL.md) — `npx skills add onefeedapi/skills --skill pgy-cost-trend`
+
+
 [Skills directory](https://skills.sh/onefeedapi/skills) · Run `npx skills add onefeedapi/skills --list` in your project to browse without installing. Review the instructions before choosing one skill.
 
 [视频号逐字稿剪辑单 · Check cut points offline](channels-cut-sheet/SKILL.md) · `npx skills add onefeedapi/skills --skill channels-cut-sheet`

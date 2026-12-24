@@ -1,6 +1,6 @@
 ---
 name: wechat-channels-transcript
-description: Turn a public WeChat Channels link into a timestamped transcript or resume an existing job. 视频号转文字与时间戳。
+description: "视频号链接转逐字稿，保留时间戳或用任务凭据续查。Resume a WeChat Channels transcript without resubmitting the video."
 ---
 
 # 视频号转文字与时间戳
@@ -13,6 +13,16 @@ description: Turn a public WeChat Channels link into a timestamped transcript or
 
 按片段原有时间单位转换为 [分:秒]，每段保留一句原话和可核对的起止时间。只有全文时标记“无分段时间”，不要用字数推算时间戳。
 
-[接口文档](https://onefeedapi.com/zh/apis/wechat_channels/videos/transcript/get/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-channels-transcript)
+[接口文档](https://onefeedapi.com/zh/apis/wechat_channels/videos/transcript/get/)
 
-[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-channels-transcript)
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/)
+
+## 仅用样例核对 · Offline check
+
+只使用以下示例，不发请求。 Use these sample inputs locally without network access.
+
+一段从 59800 毫秒到 61250 毫秒，跨过一分钟。剪辑单应显示 00:59.800–01:01.250，时长 1.45 秒。
+
+Convert the interval 59800–61250 ms before rounding. The clip crosses a minute boundary and lasts 1.45 seconds.
+
+[操作指南](https://onefeedapi.com/zh/guides/wechat-channels-api-python/) · [Guide](https://onefeedapi.com/guides/wechat-channels-api-python/)

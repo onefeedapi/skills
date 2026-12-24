@@ -1,5 +1,16 @@
 # Claude Code 社媒研究技能与小红书评论分析 · Social research skills for Claude Code and RedNote comment analysis
 
+## 按任务选择技能 · Choose a workflow
+
+下面的离线示例无需 API Key。 Each offline check works without an API key.
+
+- [公众号文章归档 · WeChat article archive](wechat-article-archive/SKILL.md) — `npx skills add onefeedapi/skills --skill wechat-article-archive`
+- [视频号转文字 · WeChat Channels transcript](wechat-channels-transcript/SKILL.md) — `npx skills add onefeedapi/skills --skill wechat-channels-transcript`
+- [小红书笔记搜索 · RedNote note search](rednote-note-research/SKILL.md) — `npx skills add onefeedapi/skills --skill rednote-note-research`
+- [星图达人报价 · Xingtu rate cards](xingtu-rate-card/SKILL.md) — `npx skills add onefeedapi/skills --skill xingtu-rate-card`
+- [蒲公英成本趋势 · Pugongying cost trend](pgy-cost-trend/SKILL.md) — `npx skills add onefeedapi/skills --skill pgy-cost-trend`
+
+
 不知道该装哪个？在项目目录运行 `npx skills add onefeedapi/skills --list` 查看完整清单。先阅读目标技能，只安装需要的一项。
 
 Run `npx skills add onefeedapi/skills --list` in your project to browse without installing. Review the instructions before choosing one skill. [Skills.sh](https://skills.sh/onefeedapi/skills)

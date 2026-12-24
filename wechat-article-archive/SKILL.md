@@ -1,6 +1,6 @@
 ---
 name: wechat-article-archive
-description: "Archive WeChat articles to Markdown and CSV with OneFeedAPI MCP. Use for 公众号文章批量导出 Markdown 和 CSV when a user asks something like 把这几篇公众号文章整理成可检索的素材库，保留每篇的缺失项。"
+description: "把公众号原文链接导出为 Markdown 和 CSV，记录缺失正文。Export WeChat articles with a source manifest."
 ---
 
 # 公众号文章批量导出 Markdown 和 CSV
@@ -25,6 +25,16 @@ description: "Archive WeChat articles to Markdown and CSV with OneFeedAPI MCP. U
 
 两篇文章都取到正文，第二篇缺评论，应交付两篇正文并标注第二篇评论未知，不能自动重试或填写零条。
 
-[接口参数](https://onefeedapi.com/zh/apis/wechat_mp/articles/export/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-article-archive) · [API reference](https://onefeedapi.com/apis/wechat_mp/articles/export/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-article-archive)
+[接口参数](https://onefeedapi.com/zh/apis/wechat_mp/articles/export/) · [API reference](https://onefeedapi.com/apis/wechat_mp/articles/export/)
 
-[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=wechat-article-archive)
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/)
+
+## 仅用样例核对 · Offline check
+
+只使用以下示例，不发请求。 Use these sample inputs locally without network access.
+
+清单有三条链接 A、B、A，只有 A 有正文。按链接去重应保留两行，B 标记缺正文，不能把两次 A 算成两篇。
+
+For links A, B, A with text only for A, keep two index rows. Flag B for recovery and export one complete article.
+
+[操作指南](https://onefeedapi.com/zh/guides/wechat-official-account-articles/) · [Guide](https://onefeedapi.com/guides/wechat-official-account-articles/)

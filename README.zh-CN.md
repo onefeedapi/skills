@@ -1,5 +1,16 @@
 # Claude Code 社媒研究技能与小红书评论分析
 
+## 先用样例核对结果
+
+打开技能，先核对文末的离线示例。无需配置密钥。
+
+- [公众号文章归档](wechat-article-archive/SKILL.md) — `npx skills add onefeedapi/skills --skill wechat-article-archive`
+- [视频号转文字](wechat-channels-transcript/SKILL.md) — `npx skills add onefeedapi/skills --skill wechat-channels-transcript`
+- [小红书笔记搜索](rednote-note-research/SKILL.md) — `npx skills add onefeedapi/skills --skill rednote-note-research`
+- [星图达人报价](xingtu-rate-card/SKILL.md) — `npx skills add onefeedapi/skills --skill xingtu-rate-card`
+- [蒲公英成本趋势](pgy-cost-trend/SKILL.md) — `npx skills add onefeedapi/skills --skill pgy-cost-trend`
+
+
 [查看目录](https://skills.sh/onefeedapi/skills) · 不知道该装哪个？在项目目录运行 `npx skills add onefeedapi/skills --list` 查看完整清单。先阅读目标技能，只安装需要的一项。
 
 [视频号逐字稿剪辑单 · Check cut points offline](channels-cut-sheet/SKILL.md) · `npx skills add onefeedapi/skills --skill channels-cut-sheet`

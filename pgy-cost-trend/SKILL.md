@@ -1,6 +1,6 @@
 ---
 name: pgy-cost-trend
-description: Check whether creator collaboration costs changed across comparable RedNote Pugongying periods. 小红书蒲公英成本趋势。
+description: "比较小红书蒲公英达人合作成本趋势。Compare creator costs over matching RedNote Pugongying periods."
 ---
 
 # 小红书蒲公英成本趋势
@@ -13,6 +13,16 @@ description: Check whether creator collaboration costs changed across comparable
 
 报告包含时间范围、两个原始值、变化幅度和样本限制。一个有效点只能描述现状。不要把历史成本当成达人当前的合同报价。
 
-[接口文档](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/costs/history/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-cost-trend)
+[接口文档](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/costs/history/)
 
-[按需获取 API Key · Optional API key](https://onefeedapi.com/console/?utm_source=skills&utm_medium=skill&utm_campaign=pgy-cost-trend)
+[按需获取 API Key · Optional API key](https://onefeedapi.com/console/)
+
+## 仅用样例核对 · Offline check
+
+只使用以下示例，不发请求。 Use these sample inputs locally without network access.
+
+同一达人同类合作，两个完整周的单次成本从 800 元涨到 920 元，涨幅 15%。若上期为零，标记无可比基数。
+
+For comparable weekly unit costs of 800 and 920, report a 15% increase. Leave the percentage undefined when the baseline is zero.
+
+[操作指南](https://onefeedapi.com/zh/guides/xiaohongshu-pgy-creator-rates/) · [Guide](https://onefeedapi.com/guides/xiaohongshu-pgy-creator-rates/)
