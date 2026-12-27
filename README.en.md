@@ -1,5 +1,8 @@
 # Social research skills for Claude Code and RedNote comment analysis
 
+[Try a 2-minute offline task · 按场景试用](QUICKSTART.md) · [Search locally · 本地查找](find_skill.py) · [All commands](INSTALL.md)
+
+
 ## Try a workflow with sample data
 
 Open a skill and try the offline check before connecting an account.

@@ -1,5 +1,8 @@
 # Claude Code 社媒研究技能与小红书评论分析 · Social research skills for Claude Code and RedNote comment analysis
 
+[Try a 2-minute offline task · 按场景试用](QUICKSTART.md) · [Search locally · 本地查找](find_skill.py) · [All commands](INSTALL.md)
+
+
 ## 按任务选择技能 · Choose a workflow
 
 下面的离线示例无需 API Key。 Each offline check works without an API key.

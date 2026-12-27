@@ -1,5 +1,8 @@
 # Claude Code 社媒研究技能与小红书评论分析
 
+[Try a 2-minute offline task · 按场景试用](QUICKSTART.md) · [Search locally · 本地查找](find_skill.py) · [All commands](INSTALL.md)
+
+
 ## 先用样例核对结果
 
 打开技能，先核对文末的离线示例。无需配置密钥。
