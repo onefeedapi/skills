@@ -2,6 +2,8 @@
 
 From a local clone, run `python3 find_skill.py xingtu` or `python3 find_skill.py 视频号`. This searches descriptions and prints commands without installing anything. Review the linked instructions first. Choose only the agent you actually use in the installer.
 
+From the repository root, run `python3 -I verify_examples.py` to check all three examples without an account or network connection.
+
 ### Which quote fits a ¥6,000 budget? · 达人报价
 
 [Review Xingtu rate cards](skills/xingtu-rate-card/SKILL.md)
@@ -33,3 +35,7 @@ npx skills add onefeedapi/skills --skill pgy-cost-trend
 “仅使用样本。上周花费 300 元，曝光 10,000。本周花费 450 元，曝光 20,000。分别计算千次曝光成本，不联网。” 总费用增加，千次曝光成本从 30 元降到 22.5 元。不同投放目标不要直接合并。
 
 [Browse all tasks](INSTALL.md). For the full Codex plugin the manifest points at the repository root, where each skill has its own directory. An MCP connection is optional for saved inputs. Installing does not grant a data budget.
+
+The weekly spend rose from CNY 300 to 450 while impressions doubled from 10,000 to 20,000. The cost per thousand fell from CNY 30 to 22.50. Compare campaigns with the same objective before interpreting the change.
+
+Optional live references · [Xingtu creator rates](https://onefeedapi.com/apis/douyin/xingtu/creators/rates/get/) · [WeChat Channels transcription](https://onefeedapi.com/apis/wechat_channels/videos/transcript/get/) · [Pugongying cost history](https://onefeedapi.com/apis/xiaohongshu/pgy/creators/costs/history/). Live calls require separate authorization and may cost credits.
