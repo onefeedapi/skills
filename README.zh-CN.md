@@ -1,5 +1,7 @@
 # Claude Code 社媒研究技能与小红书评论分析
 
+[按任务挑选一项技能 / Choose a skill by task](FIELD-GUIDE.md) · [Dify sample workflows](https://github.com/onefeedapi/dify-plugin-onefeedapi/releases/tag/research-workflows-v1)
+
 ## 用现有数据试跑
 
 下载 JSON 并导入 n8n，先运行内置样例，再换成脱敏数据。练习不会发起采集。另行运行 Apify 或查询实时数据可能产生费用。右栏技能用于整理后续分析。

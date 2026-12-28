@@ -1,5 +1,7 @@
 # Social research skills for Claude Code and RedNote comment analysis
 
+[按任务挑选一项技能 / Choose a skill by task](FIELD-GUIDE.md) · [Dify sample workflows](https://github.com/onefeedapi/dify-plugin-onefeedapi/releases/tag/research-workflows-v1)
+
 ## Work with a saved export
 
 Import the JSON file into n8n and run the sample first. The tutorial uses local data. Starting a separate Apify run or fetching live data can incur charges. Use the linked skill to interpret the results.
