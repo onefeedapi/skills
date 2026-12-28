@@ -4,7 +4,7 @@ import re
 import sys
 
 def index(root):
-    for path in sorted(root.glob('*/SKILL.md')):
+    for path in sorted(root.glob('skills/*/SKILL.md')):
         front = path.read_text(encoding='utf8').split('---',2)[1]
         name = path.parent.name
         if not re.fullmatch('[a-z0-9-]+',name) or not re.search('^name: *'+name+' *$',front,re.M):

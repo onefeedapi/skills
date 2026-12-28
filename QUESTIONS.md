@@ -21,7 +21,7 @@ Expected result · 预期结果　A+B = 5.2 s, C = 2 s, 0.8 s left.
 
 Compare the union of intervals with the edit budget.
 
-[Review skill · 查看技能](channels-cut-sheet/SKILL.md)
+[Review skill · 查看技能](skills/channels-cut-sheet/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill channels-cut-sheet
@@ -34,7 +34,7 @@ npx skills add onefeedapi/skills --skill channels-cut-sheet
 
 Keep replay dates separate from broadcast dates.
 
-[Review skill · 查看技能](wechat-replay-schedule/SKILL.md)
+[Review skill · 查看技能](skills/wechat-replay-schedule/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill wechat-replay-schedule
@@ -47,7 +47,7 @@ npx skills add onefeedapi/skills --skill wechat-replay-schedule
 
 Check replies in context before marking a case closed.
 
-[Review skill · 查看技能](channels-answer-gaps/SKILL.md)
+[Review skill · 查看技能](skills/channels-answer-gaps/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill channels-answer-gaps
@@ -60,7 +60,7 @@ npx skills add onefeedapi/skills --skill channels-answer-gaps
 
 Separate size and availability questions from returns.
 
-[Review skill · 查看技能](wechat-channels-buying-questions/SKILL.md)
+[Review skill · 查看技能](skills/wechat-channels-buying-questions/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill wechat-channels-buying-questions
@@ -73,7 +73,7 @@ npx skills add onefeedapi/skills --skill wechat-channels-buying-questions
 
 Use two snapshots of the same video and flag falling counters.
 
-[Review skill · 查看技能](wechat-channels-snapshot/SKILL.md)
+[Review skill · 查看技能](skills/wechat-channels-snapshot/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill wechat-channels-snapshot
@@ -89,7 +89,7 @@ npx skills add onefeedapi/skills --skill wechat-channels-snapshot
 
 Keep unknown demographics visible.
 
-[Review skill · 查看技能](xingtu-audience-fit/SKILL.md)
+[Review skill · 查看技能](skills/xingtu-audience-fit/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill xingtu-audience-fit
@@ -102,7 +102,7 @@ npx skills add onefeedapi/skills --skill xingtu-audience-fit
 
 Compare the topic mix with the brief before asking for a quote.
 
-[Review skill · 查看技能](xingtu-content-fit/SKILL.md)
+[Review skill · 查看技能](skills/xingtu-content-fit/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill xingtu-content-fit
@@ -115,7 +115,7 @@ npx skills add onefeedapi/skills --skill xingtu-content-fit
 
 Use terms from recent work without inventing endorsements.
 
-[Review skill · 查看技能](xingtu-brief-vocabulary/SKILL.md)
+[Review skill · 查看技能](skills/xingtu-brief-vocabulary/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill xingtu-brief-vocabulary
@@ -128,7 +128,7 @@ npx skills add onefeedapi/skills --skill xingtu-brief-vocabulary
 
 Compare like durations and identify the observation window.
 
-[Review skill · 查看技能](xingtu-completion-audit/SKILL.md)
+[Review skill · 查看技能](skills/xingtu-completion-audit/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill xingtu-completion-audit
@@ -141,7 +141,7 @@ npx skills add onefeedapi/skills --skill xingtu-completion-audit
 
 Report ranges and keep their endpoints intact.
 
-[Review skill · 查看技能](xingtu-commerce-report/SKILL.md)
+[Review skill · 查看技能](skills/xingtu-commerce-report/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill xingtu-commerce-report
@@ -157,7 +157,7 @@ npx skills add onefeedapi/skills --skill xingtu-commerce-report
 
 Show sample size alongside the median.
 
-[Review skill · 查看技能](pgy-case-median/SKILL.md)
+[Review skill · 查看技能](skills/pgy-case-median/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill pgy-case-median
@@ -170,7 +170,7 @@ npx skills add onefeedapi/skills --skill pgy-case-median
 
 Explain the comparison criteria for each candidate.
 
-[Review skill · 查看技能](pgy-creator-alternatives/SKILL.md)
+[Review skill · 查看技能](skills/pgy-creator-alternatives/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill pgy-creator-alternatives
@@ -183,7 +183,7 @@ npx skills add onefeedapi/skills --skill pgy-creator-alternatives
 
 Check changes across comparable dates.
 
-[Review skill · 查看技能](pgy-follower-growth/SKILL.md)
+[Review skill · 查看技能](skills/pgy-follower-growth/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill pgy-follower-growth
@@ -196,7 +196,7 @@ npx skills add onefeedapi/skills --skill pgy-follower-growth
 
 Compare growth rates over the same period.
 
-[Review skill · 查看技能](pgy-demand-trend/SKILL.md)
+[Review skill · 查看技能](skills/pgy-demand-trend/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill pgy-demand-trend
@@ -209,7 +209,7 @@ npx skills add onefeedapi/skills --skill pgy-demand-trend
 
 Keep related terms separate from observed follow-up searches.
 
-[Review skill · 查看技能](pgy-search-journey/SKILL.md)
+[Review skill · 查看技能](skills/pgy-search-journey/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill pgy-search-journey
@@ -222,7 +222,7 @@ npx skills add onefeedapi/skills --skill pgy-search-journey
 
 Compare the questions asked on each platform.
 
-[Review skill · 查看技能](rednote-douyin-intent/SKILL.md)
+[Review skill · 查看技能](skills/rednote-douyin-intent/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill rednote-douyin-intent
@@ -235,7 +235,7 @@ npx skills add onefeedapi/skills --skill rednote-douyin-intent
 
 Keep unlabelled variants in a separate bucket.
 
-[Review skill · 查看技能](rednote-review-variants/SKILL.md)
+[Review skill · 查看技能](skills/rednote-review-variants/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill rednote-review-variants
@@ -248,7 +248,7 @@ npx skills add onefeedapi/skills --skill rednote-review-variants
 
 Compare pinned examples with the recent feed.
 
-[Review skill · 查看技能](rednote-pinned-audit/SKILL.md)
+[Review skill · 查看技能](skills/rednote-pinned-audit/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill rednote-pinned-audit
@@ -264,7 +264,7 @@ npx skills add onefeedapi/skills --skill rednote-pinned-audit
 
 Use the stated baseline. TGI does not give audience size.
 
-[Review skill · 查看技能](douyin-keyword-tgi/SKILL.md)
+[Review skill · 查看技能](skills/douyin-keyword-tgi/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill douyin-keyword-tgi
@@ -277,7 +277,7 @@ npx skills add onefeedapi/skills --skill douyin-keyword-tgi
 
 Mark gaps for review without assuming deletion.
 
-[Review skill · 查看技能](douyin-series-gaps/SKILL.md)
+[Review skill · 查看技能](skills/douyin-series-gaps/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill douyin-series-gaps
@@ -290,7 +290,7 @@ npx skills add onefeedapi/skills --skill douyin-series-gaps
 
 Record the observation time before sharing the shortlist.
 
-[Review skill · 查看技能](douyin-live-check/SKILL.md)
+[Review skill · 查看技能](skills/douyin-live-check/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill douyin-live-check
@@ -306,7 +306,7 @@ npx skills add onefeedapi/skills --skill douyin-live-check
 
 Deduplicate links before comparing headlines.
 
-[Review skill · 查看技能](wechat-coverage-ledger/SKILL.md)
+[Review skill · 查看技能](skills/wechat-coverage-ledger/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill wechat-coverage-ledger
@@ -319,7 +319,7 @@ npx skills add onefeedapi/skills --skill wechat-coverage-ledger
 
 Group recurring questions and preserve a short example.
 
-[Review skill · 查看技能](wechat-editorial-questions/SKILL.md)
+[Review skill · 查看技能](skills/wechat-editorial-questions/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill wechat-editorial-questions
@@ -332,7 +332,7 @@ npx skills add onefeedapi/skills --skill wechat-editorial-questions
 
 Pair each proposed correction with the original claim.
 
-[Review skill · 查看技能](wechat-reader-corrections/SKILL.md)
+[Review skill · 查看技能](skills/wechat-reader-corrections/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill wechat-reader-corrections
@@ -345,7 +345,7 @@ npx skills add onefeedapi/skills --skill wechat-reader-corrections
 
 Flag the date and baseline without assuming a cause.
 
-[Review skill · 查看技能](wechat-index-spikes/SKILL.md)
+[Review skill · 查看技能](skills/wechat-index-spikes/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill wechat-index-spikes
@@ -358,7 +358,7 @@ npx skills add onefeedapi/skills --skill wechat-index-spikes
 
 Group overlapping stories and name the coverage window.
 
-[Review skill · 查看技能](wechat-trending-brief/SKILL.md)
+[Review skill · 查看技能](skills/wechat-trending-brief/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill wechat-trending-brief
@@ -374,7 +374,7 @@ npx skills add onefeedapi/skills --skill wechat-trending-brief
 
 Separate confirmed setups from unverified suggestions.
 
-[Review skill · 查看技能](bilibili-version-notes/SKILL.md)
+[Review skill · 查看技能](skills/bilibili-version-notes/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill bilibili-version-notes
@@ -387,7 +387,7 @@ npx skills add onefeedapi/skills --skill bilibili-version-notes
 
 Map each correction to the relevant step.
 
-[Review skill · 查看技能](bilibili-comment-errata/SKILL.md)
+[Review skill · 查看技能](skills/bilibili-comment-errata/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill bilibili-comment-errata
@@ -400,7 +400,7 @@ npx skills add onefeedapi/skills --skill bilibili-comment-errata
 
 Cluster nearby timestamps and inspect the surrounding explanation.
 
-[Review skill · 查看技能](bilibili-danmaku-review/SKILL.md)
+[Review skill · 查看技能](skills/bilibili-danmaku-review/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill bilibili-danmaku-review
@@ -413,7 +413,7 @@ npx skills add onefeedapi/skills --skill bilibili-danmaku-review
 
 Separate polls from ordinary posts before comparing formats.
 
-[Review skill · 查看技能](youtube-community-poll/SKILL.md)
+[Review skill · 查看技能](skills/youtube-community-poll/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill youtube-community-poll

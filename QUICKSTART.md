@@ -4,7 +4,7 @@ From a local clone, run `python3 find_skill.py xingtu` or `python3 find_skill.py
 
 ### Which quote fits a ¥6,000 budget? · 达人报价
 
-[Review Xingtu rate cards](xingtu-rate-card/SKILL.md)
+[Review Xingtu rate cards](skills/xingtu-rate-card/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill xingtu-rate-card
@@ -14,17 +14,17 @@ Try this offline prompt. “Use only these quotes in CNY. A asks 5,800 for a 30-
 
 ### Can I cut a clip at 13 seconds? · 视频号剪辑
 
-[Review the cut sheet](channels-cut-sheet/SKILL.md)
+[Review the cut sheet](skills/channels-cut-sheet/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill channels-cut-sheet
 ```
 
-“Use only this transcript. 10–15s: ‘We tested two methods.’ 15–21s: ‘Only the second worked.’ Flag a requested cut at 13s.” The cut is inside the first segment. Keep both segments if the result matters. For a new recording use [transcription](wechat-channels-transcript/SKILL.md) separately, with explicit approval.
+“Use only this transcript. 10–15s: ‘We tested two methods.’ 15–21s: ‘Only the second worked.’ Flag a requested cut at 13s.” The cut is inside the first segment. Keep both segments if the result matters. For a new recording use [transcription](skills/wechat-channels-transcript/SKILL.md) separately, with explicit approval.
 
 ### Did campaign costs rise? · 蒲公英投放成本
 
-[Review cost trends](pgy-cost-trend/SKILL.md)
+[Review cost trends](skills/pgy-cost-trend/SKILL.md)
 
 ```sh
 npx skills add onefeedapi/skills --skill pgy-cost-trend

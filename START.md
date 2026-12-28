@@ -21,7 +21,7 @@ npx skills add onefeedapi/skills --skill wechat-coverage-ledger
 
 Three distinct links remain. Compare p1 and p2 before counting independent reports. The title of p3 alone does not establish relevance. Without dates, do not infer who published first.
 
-[Skill](wechat-coverage-ledger/SKILL.md) · [Search parameters](https://onefeedapi.com/apis/wechat/posts/search/) · [Optional Apify search](https://apify.com/onefeedapi/wechat-official-account-articles)
+[Skill](skills/wechat-coverage-ledger/SKILL.md) · [Search parameters](https://onefeedapi.com/apis/wechat/posts/search/) · [Optional Apify search](https://apify.com/onefeedapi/wechat-official-account-articles)
 
 ## Does one viral post distort the benchmark? · 蒲公英案例中位数
 
@@ -33,7 +33,7 @@ npx skills add onefeedapi/skills --skill pgy-case-median
 
 Keep the zero, count B once and exclude E. Four observations remain. The median is 150 reads, the mean is 2,500 and the mean without D is 100. Report the three numbers together before choosing a benchmark.
 
-[Skill](pgy-case-median/SKILL.md)
+[Skill](skills/pgy-case-median/SKILL.md)
 
 ## Can this creator meet the audience brief? · 星图人群匹配
 
@@ -45,7 +45,7 @@ npx skills add onefeedapi/skills --skill xingtu-audience-fit
 
 The overlap could range from 0% to 37%. Neither the two percentages nor their product can establish a match. Request a cross-tabulation before shortlisting.
 
-[Skill](xingtu-audience-fit/SKILL.md)
+[Skill](skills/xingtu-audience-fit/SKILL.md)
 
 ## Where should I cut a clip? · 视频号逐字稿定位
 
@@ -57,4 +57,4 @@ npx skills add onefeedapi/skills --skill wechat-channels-transcript
 
 Keep both instructions. The 14–16 second gap is unverified. Flag it for review before quoting the clip as a continuous statement.
 
-[Skill](wechat-channels-transcript/SKILL.md) · [All commands · 完整安装清单](INSTALL.md)
+[Skill](skills/wechat-channels-transcript/SKILL.md) · [All commands · 完整安装清单](INSTALL.md)
