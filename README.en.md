@@ -1,5 +1,7 @@
 # Social research skills for Claude Code and RedNote comment analysis
 
+[30 questions with individual install commands · 按问题选技能并复制单项安装命令](QUESTIONS.md)
+
 [按任务挑选一项技能 / Choose a skill by task](FIELD-GUIDE.md) · [Dify sample workflows](https://github.com/onefeedapi/dify-plugin-onefeedapi/releases/tag/research-workflows-v1)
 
 ## Work with a saved export
