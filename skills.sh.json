@@ -1,0 +1,125 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "WeChat Channels · 视频号",
+      "description": "Work with transcripts, clip timestamps and viewer questions.",
+      "skills": [
+        "channels-answer-gaps",
+        "channels-cut-sheet",
+        "wechat-channels-buying-questions",
+        "wechat-channels-scan",
+        "wechat-channels-snapshot",
+        "wechat-channels-transcript"
+      ]
+    },
+    {
+      "title": "Douyin Xingtu · 星图",
+      "description": "Compare creator quotes, audience fit and campaign performance.",
+      "skills": [
+        "xingtu-audience-fit",
+        "xingtu-brief-vocabulary",
+        "xingtu-commerce-report",
+        "xingtu-completion-audit",
+        "xingtu-content-fit",
+        "xingtu-rate-card"
+      ]
+    },
+    {
+      "title": "RedNote · 小红书与蒲公英",
+      "description": "Review seeding campaigns, comparable creator cases and content.",
+      "skills": [
+        "pgy-case-median",
+        "pgy-cost-trend",
+        "pgy-creator-alternatives",
+        "pgy-demand-trend",
+        "pgy-follower-growth",
+        "pgy-search-journey",
+        "rednote-creator-budget",
+        "rednote-douyin-intent",
+        "rednote-image-ocr",
+        "rednote-note-research",
+        "rednote-pinned-audit",
+        "rednote-review-variants",
+        "rednote-seeding-board"
+      ]
+    },
+    {
+      "title": "Douyin · 抖音",
+      "description": "Investigate rising topics, search demand and viewer feedback.",
+      "skills": [
+        "douyin-batch-metrics",
+        "douyin-comment-faq",
+        "douyin-keyword-index",
+        "douyin-keyword-tgi",
+        "douyin-live-check",
+        "douyin-posting-cadence",
+        "douyin-related-keywords",
+        "douyin-series-gaps",
+        "douyin-support-thread",
+        "douyin-trend-brief",
+        "douyin-video-review"
+      ]
+    },
+    {
+      "title": "WeChat Official Accounts · 公众号",
+      "description": "Build an article archive and compare coverage and engagement.",
+      "skills": [
+        "wechat-account-finder",
+        "wechat-article-archive",
+        "wechat-article-engagement",
+        "wechat-brief",
+        "wechat-claim-check",
+        "wechat-coverage-ledger",
+        "wechat-editorial-questions",
+        "wechat-index-spikes",
+        "wechat-reader-corrections",
+        "wechat-replay-schedule",
+        "wechat-series-index",
+        "wechat-trending-brief"
+      ]
+    },
+    {
+      "title": "Bilibili and Chinese communities",
+      "description": "Review Bilibili, Weibo, Zhihu and Kuaishou content.",
+      "skills": [
+        "bilibili-comment-errata",
+        "bilibili-danmaku-review",
+        "bilibili-save-signals",
+        "bilibili-tutorial-map",
+        "bilibili-version-notes",
+        "kuaishou-video-hooks",
+        "weibo-event-timeline",
+        "weibo-repost-context",
+        "zhihu-question-discovery"
+      ]
+    },
+    {
+      "title": "International platforms",
+      "description": "Research social content on TikTok, Instagram, YouTube, X and other networks.",
+      "skills": [
+        "instagram-feedback-triage",
+        "linkedin-topic-brief",
+        "pinterest-moodboard",
+        "reddit-problem-map",
+        "threads-conversation-map",
+        "tiktok-format-scan",
+        "tiktok-product-scan",
+        "x-mentions-brief",
+        "youtube-channel-discovery",
+        "youtube-comment-localization",
+        "youtube-community-poll"
+      ]
+    },
+    {
+      "title": "Cross-platform research",
+      "description": "Select creators, monitor competitors and classify comments.",
+      "skills": [
+        "comment-themes",
+        "competitor-monitor",
+        "creator-shortlist"
+      ]
+    }
+  ]
+}
