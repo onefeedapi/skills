@@ -178,9 +178,9 @@ Try this first: “Find the Xiaohongshu note search operation and explain its pa
 
 ## Claude Code · 安装 71 个技能
 
-Run these commands in Claude Code to add the OneFeedAPI community marketplace and install all 71 workflows. Connect [OneFeedAPI MCP](https://onefeedapi.com/mcp/) separately before using the tools.
+Run these commands in Claude Code to add the OneFeedAPI community marketplace and install all 71 workflows. Connect [OneFeedAPI MCP](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=skills) separately before using the tools.
 
-在 Claude Code 中依次执行以下命令。插件安装 71 个技能，使用前请另行[连接 MCP](https://onefeedapi.com/zh/mcp/)。
+在 Claude Code 中依次执行以下命令。插件安装 71 个技能，使用前请另行[连接 MCP](https://onefeedapi.com/zh/mcp/?utm_source=github&utm_medium=referral&utm_campaign=skills)。
 
 ```text
 /plugin marketplace add onefeedapi/skills
