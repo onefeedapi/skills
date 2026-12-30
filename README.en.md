@@ -1,5 +1,15 @@
 # Social research skills for Claude Code and RedNote comment analysis
 
+[Download the offline skill finder · 下载离线检索器](https://github.com/onefeedapi/skills/releases/download/skill-finder-v1/choose.html) · [Inspect the source](choose.py)
+
+Open the downloaded HTML in a browser. Search by task, review a skill and copy just its install command. The file has no analytics or auto-install. 先用以下样例试跑，不联网查询。
+
+| Real question | Install one skill | Check with a fictional example, offline only |
+|---|---|---|
+| How do I timestamp a WeChat Channels transcript? 视频号转文字 | `npx skills add onefeedapi/skills --skill wechat-channels-transcript` | Convert 59800–61250 ms. The clip lasts 1.45 seconds even though it crosses a minute boundary. |
+| Which Douyin Xingtu quote fits? 抖音星图报价 | `npx skills add onefeedapi/skills --skill xingtu-rate-card` | A CNY 4,000 photo offer cannot replace a 30-second video. Compare the 5,800 and 6,500 video offers against 6,000. Only the first fits. |
+| Is one viral RedNote post skewing expectations? 小红书蒲公英 | `npx skills add onefeedapi/skills --skill pgy-case-median` | For 100, 120, 140 and 9,640 reads, compare a median of 130 with a mean of 2,500. |
+
 [30 questions with individual install commands · 按问题选技能并复制单项安装命令](QUESTIONS.md)
 
 [按任务挑选一项技能 / Choose a skill by task](FIELD-GUIDE.md) · [Dify sample workflows](https://github.com/onefeedapi/dify-plugin-onefeedapi/releases/tag/research-workflows-v1)
